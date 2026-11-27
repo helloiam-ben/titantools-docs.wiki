@@ -1,6 +1,6 @@
 # Social & PVP and Officer Hub
 
-Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide covers TitanTools dev.44.1. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
+Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide covers TitanTools dev.45. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
 
 ## Guild lists and personal alerts
 
@@ -30,13 +30,13 @@ If your lists are out of date, use **Settings → Guild Data → Refresh All Dat
 
 Open **Officer Hub → Pending Approvals**. Review the list, subject and reason, then select **Approve for Submission** or **Reject**. Approval is required for every submission, including the Guild Master’s. TitanTools can queue decisions while all authorised publishers are offline.
 
-Publishers open **Pending Submissions** to see approved changes and select **Publish accepted changes** when ready. Guild clients receive the published update. A publisher may be able to coordinate the queue while the Guild Master is offline once that publisher has received the current permissions.
+Publishers use **Pending Submissions** to **Publish** or **Reject** each approved change separately. The section opens automatically when an approved entry is ready. Feedback clears when you collapse the section or leave the hub. Guild clients receive each published update. An authorised publisher can coordinate the queue while the Guild Master is offline once that publisher has received the current permissions.
 
-The official Guild Master manages **Officer Hub → Permission Controls**. Each setting includes the selected rank and higher ranks.
+**Character Claims** and **Pending Submissions** are in the left column. **Pending Approvals** and **Permission Controls** are in the right. Submission reviewers can use **Pending Approvals**, publishers can see **Pending Submissions**, and the official Guild Master alone manages **Permission Controls**. Each permission setting includes the selected guild rank and higher ranks.
 
 | Setting | What it grants |
 | --- | --- |
-| **Officer Hub access** | Open the hub and review submissions and character claims. |
+| **Officer Hub access** | Open the hub, review submissions and character claims, and cancel Gold Rolls in your current group. |
 | **Publish access** | Publish approved social-list changes. Select from ranks with Officer Hub access. |
 | **Profession export access** | Export profession data for the website. Select from ranks with Officer Hub access. |
 
@@ -50,4 +50,4 @@ From **Guild → Members**, use **My Characters → Link this character** on an 
 2. Log in on the other character and select **Confirm link** when the request appears. Across accounts, use **Copy code** on the request and **My Characters → Import claim code** on the other character.
 3. Once both characters have confirmed, an authorised officer opens **Officer Hub → Character Claims** and chooses **Approve link** or **Reject**. The members list shows an approved link with a chain icon. Hover over it to see the main.
 
-Confirm a link only for characters you control. The two confirmations can arrive on different days. If a claim or decision is waiting, check whether an authorised publisher is online and try **Refresh All Data**. [Troubleshooting](Troubleshooting)
+Confirm a link only for characters you control. The two confirmations can arrive on different days. If a claim is waiting, check whether an authorised publisher is online and try **Refresh All Data**. An officer needs an online publisher to receive a claim decision. [Guild and Professions](Guild-and-Professions) · [Troubleshooting](Troubleshooting)

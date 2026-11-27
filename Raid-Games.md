@@ -1,0 +1,36 @@
+# Raid Games
+
+Open **Raid Tools → Games → Gold Roll** to run a Gold Roll or see its leaderboards. **WoW Trivia** is marked **Coming soon**. Gold Roll hosting is available within the supported pilot guild.
+
+## Start or join a Gold Roll
+
+1. Select **New Gold Roll** or type `/ttgr` or `/titangr` in WoW chat.
+2. Choose your current **Party** or **Raid** and enter a wager in whole gold. The setup starts at **200g**, a **90-second** sign-up window, and a **20-second** roll reminder. You can change all three. Select **Start** when your group is ready.
+3. In the announced chat channel, type `1` to join or `-1` to withdraw before sign-ups close. The host can follow the joined list in the addon. At least two players must join. Group members can participate through chat even without the addon.
+4. At the end of sign-ups, roll the announced amount. In a 200g round, type `/roll 200` in WoW chat or click **Roll** when it appears. The live table shows who's rolled and who's waiting.
+
+For a 200g round with default sign-ups, the party or raid sees these messages.
+
+> A TitanTools Gold Roll is starting! Wager: 200g. You have 90 seconds to type 1 to join or -1 to exit.
+>
+> Time's up! Everyone type /roll 200 now!
+
+If anyone is still waiting after the reminder interval, the host announces **These players still need to roll:** followed by their names.
+
+## Result and tiebreakers
+
+The highest roller wins the difference between the highest and lowest original rolls. The lowest roller owes that gold to the winner. If the high and low rolls are 173 and 58, the payout is **115g**.
+
+Players tied for highest reroll to find the winner. If more than one player remains tied for lowest, those players reroll to find who owes the gold. Follow the new chat instructions when a tie is announced. The prize stays at the original difference. For a 1g wager, ties use `/roll 100` to break the tie.
+
+A round can end without a payout if fewer than two players join or a participant leaves during rolling.
+
+The group sees **Congratulations to [winner]! [loser] owes you [amount] gold.** Players handle the gold trade themselves.
+
+A player with **Officer Hub access** can use **Cancel all Gold Rolls in progress** for their current group. The party or raid sees **An Officer has overridden the Gold Roll session and cancelled it.** [Social and Officer Hub](Social-and-Officer-Hub)
+
+## Leaderboards and score codes
+
+Open **Leaderboards** from Gold Roll to see **Most Gold Won** and **Most Gold Lost**. These boards total completed results stored by your copy of TitanTools. They track the announced result, independently of the manual gold trade.
+
+Choose **Export Scores** to copy a versioned code containing saved game results. To merge a code from another player, open **Import Scores**, paste it, and select **Import Scores**. TitanTools reports records added and already saved. Gold Roll is the game currently contributing scores. [Commands](Commands)

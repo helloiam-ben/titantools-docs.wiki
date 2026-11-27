@@ -6,7 +6,7 @@ Check that you installed the Forever ZIP and placed the extracted `TitanTools` f
 
 ## I can open the addon, but a page is missing
 
-Check **Settings → TitanTools Modules**, enable the page, then `/reload`. The pilot’s guild pages need verified Titan OCE membership in Forever. **Officer Hub** also depends on guild permissions. Raiders outside the guild can reopen their loot responses with `/tt` when they are in an active TitanTools raid. [Settings](Settings) · [Social and Officer Hub](Social-and-Officer-Hub)
+Check **Settings → Modules**, enable the page, then `/reload`. The pilot’s guild pages need verified Titan OCE membership in Forever. **Officer Hub** also depends on guild permissions. Raiders outside the guild can reopen their loot responses with `/tt` when they are in an active TitanTools raid. [Settings](Settings) · [Social and Officer Hub](Social-and-Officer-Hub)
 
 ## A recipe, key or quest report looks stale
 
@@ -15,6 +15,10 @@ A guildmate's row can reflect the latest report your client received. For recipe
 ## A raid item did not appear in the trade window
 
 Check that you are trading the awarded recipient and have the correct item in your bags. TitanTools can auto-fill a confirmed unbound single item without a timer, or a timed item the game allows you to trade. Use the native trade window for stacks or when you need to choose between matching copies. Review the recipient and offered items before clicking **Trade**. [Loot Council and Trading](Loot-Council-and-Trading)
+
+## My Gold Roll entry or roll is missing
+
+Use the announced party or raid channel to type `1` before sign-ups close. After the roll announcement, use the exact range in chat or select **Roll** when it is available. If you're asked to reroll in a tie, wait for the corresponding announcement. [Raid Games](Raid-Games)
 
 ## Reporting a problem
 

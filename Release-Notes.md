@@ -1,6 +1,14 @@
 # Release Notes
 
-**Current pilot:** `0.1.0-dev.44.1`. [Installation and download](Installation)
+**Current pilot:** `0.1.0-dev.45`. [Installation and download](Installation)
+
+## 0.1.0-dev.45
+
+- **Raid Tools** groups **Loot Management** and **Games**. Gold Roll opens from Games or with `/ttgr`. Start a wager in party or raid chat, follow sign-ups and rolls live, and share leaderboard records with a score code. [Raid Games](Raid-Games)
+- **Loot Council** shows gear, notes, votes, and rolls. Request a roll from an individual or group by response. Session eligibility uses the roster at the start of each round. Pending trades can be cleared by row or all at once. [Loot Council and Trading](Loot-Council-and-Trading)
+- **Guild → Members** keeps character and rank names readable, adapts profession displays to the window, and indicates when an offline character has a linked character online. Character claims and submissions have dedicated Officer Hub queues. [Guild and Professions](Guild-and-Professions) · [Social and Officer Hub](Social-and-Officer-Hub)
+- **Quests** adds a direct Table View or Tile View switch and collapsible progress groups. **Dungeon Keys** updates its default filters to Scholomance, Stratholme, Dire Maul North/West and UBRS. [Quests and Dungeon Keys](Quests-and-Dungeon-Keys)
+- **Settings** arranges tools in two columns and adds an estimate of saved data by category. The sidebar and minimap shortcuts use the updated page names. [Settings](Settings)
 
 ## 0.1.0-dev.44.1
 
