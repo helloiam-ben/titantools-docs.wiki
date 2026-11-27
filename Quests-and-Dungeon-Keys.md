@@ -1,6 +1,6 @@
 # Quests and Dungeon Keys
 
-Applies to TitanTools dev.45. Open TitanTools with `/tt` or `/titan`. Choose **Quests** to track quest chains or **Guild → Dungeon Keys** to find a character who can unlock a dungeon.
+Applies to TitanTools dev.46. Open TitanTools with `/tt` or `/titan`. Choose **Quests** to track quest chains or **Guild → Dungeon Keys** to find a character who can unlock a dungeon.
 
 ## Quests
 
@@ -28,11 +28,11 @@ Each tile shows how many characters can unlock that route and how many of those 
 | --- | --- | ---: | --- |
 | Scarlet Monastery | The Scarlet Key | 175 | Optional |
 | Dalaran | Dalaran Sewer Key | — | Optional |
+| Blackrock Depths (BRD) | Shadowforge Key or its completed key quest | 280 | Optional |
 | Scholomance | Skeleton Key or its completed key quest | 280 | Yes |
 | Stratholme | Key to the City | 300 | Yes |
 | Dire Maul North and West | Crescent Key | 300 | Yes |
 | Upper Blackrock Spire (UBRS) | Completed Seal of Ascension quest chain | — | Yes |
-| Blackrock Depths (BRD) | Shadowforge Key or its completed key quest | 280 | Optional |
 
 Hover **Can Unlock** to see the reason. Depending on the route, TitanTools checks for a key in bags, a completed key quest or sufficient Rogue Lockpicking. A blank cell means the directory has no positive unlock evidence for that character and route. A green marker shows the character is online. A blue marker means the character is offline and a linked character is online. Hover the presence square to see who.
 

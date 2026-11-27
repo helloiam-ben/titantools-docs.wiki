@@ -2,7 +2,7 @@
 
 ## Get the pilot build
 
-Use the ZIP for **World of Warcraft: Forever**. [Download TitanTools 0.1.0-dev.45](https://titan-tools-pilot-download-28.workspace-911365.chatgpt.site/6ced2e8d3541bfe9d8ce0c6e6282bd61/TitanTools-0.1.0-dev.45.zip)
+Use the ZIP for **World of Warcraft: Forever**. [Download TitanTools 0.1.0-dev.46](https://titan-tools-pilot-download-28.workspace-911365.chatgpt.site/66483e886618d64b735766d5bf577655/TitanTools-0.1.0-dev.46.zip)
 
 1. Exit the game and extract the ZIP.
 2. Move the extracted `TitanTools` folder into Forever’s `Interface/AddOns` folder. You should end up with `Interface/AddOns/TitanTools/TitanTools_Forever.toc`.
@@ -21,6 +21,7 @@ Exit the game and replace the existing `Interface/AddOns/TitanTools` folder with
 
 ## Previous pilot builds
 
+- [TitanTools 0.1.0-dev.45](https://titan-tools-pilot-download-28.workspace-911365.chatgpt.site/6ced2e8d3541bfe9d8ce0c6e6282bd61/TitanTools-0.1.0-dev.45.zip)
 - [TitanTools 0.1.0-dev.44.1](https://titan-tools-pilot-download-28.workspace-911365.chatgpt.site/8e51a6693106afb897ea58cd1df842ac/TitanTools-0.1.0-dev.44.1.zip)
 
 See [Troubleshooting](Troubleshooting) if the addon is missing or a feature is unavailable. [Release Notes](Release-Notes) lists changes by pilot version.

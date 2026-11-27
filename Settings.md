@@ -13,7 +13,7 @@ Open **Settings** at the bottom of the TitanTools sidebar. Click each section he
 
 **Interface**, **Modules**, and **Network Activity** are in the left column. **Guild Data**, **Addon Versions**, and **Data Storage** are in the right. **Addon Versions** is available to verified guild members.
 
-Turning off a module hides its view after reload. Eligible guild reporting continues in the background. **Loot Management** stays enabled for loot sessions. Officer Hub visibility follows guild permissions. [Social and Officer Hub](Social-and-Officer-Hub)
+Turning off a module hides its view after reload. Eligible guild reporting continues in the background. **Raid Games** is optional. **Loot Management** stays enabled for loot sessions. Officer Hub visibility follows guild permissions. [Social and Officer Hub](Social-and-Officer-Hub) · [Raid Games](Raid-Games)
 
 **Network Activity** counts readable TitanTools payloads without WoW's network overhead. **Data Storage** estimates saved data when expanded. Its categories include professions, roster, quests, social and officer data, loot history, pending trades and sessions, game scores, and preferences.
 

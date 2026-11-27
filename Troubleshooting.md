@@ -14,11 +14,11 @@ A guildmate's row can reflect the latest report your client received. For recipe
 
 ## A raid item did not appear in the trade window
 
-Check that you are trading the awarded recipient and have the correct item in your bags. TitanTools can auto-fill a confirmed unbound single item without a timer, or a timed item the game allows you to trade. Use the native trade window for stacks or when you need to choose between matching copies. Review the recipient and offered items before clicking **Trade**. [Loot Council and Trading](Loot-Council-and-Trading)
+Check that you are trading the awarded recipient and have the correct item in your bags. TitanTools can auto-fill a confirmed unbound single item without a timer, or a timed item the game allows you to trade. With several eligible copies, it favours the earliest expiry. Review the recipient and offered items before clicking **Trade**. Use the native trade window for stacks or to choose a specific eligible copy yourself. [Loot Council and Trading](Loot-Council-and-Trading)
 
 ## My Gold Roll entry or roll is missing
 
-Use the announced party or raid channel to type `1` before sign-ups close. After the roll announcement, use the exact range in chat or select **Roll** when it is available. If you're asked to reroll in a tie, wait for the corresponding announcement. [Raid Games](Raid-Games)
+Use the announced party or raid channel to type `1` before sign-ups close. After the roll announcement, use the exact range in chat or select **Roll** when it is available. If you're asked to reroll in a tie, wait for the corresponding announcement. If Gold Roll setup is disabled by the lock, ask a guild officer to unlock it in the Games view. [Raid Games](Raid-Games)
 
 ## Reporting a problem
 

@@ -2,6 +2,8 @@
 
 Open **Raid Tools → Games → Gold Roll** to run a Gold Roll or see its leaderboards. **WoW Trivia** is marked **Coming soon**. Gold Roll hosting is available within the supported pilot guild.
 
+Gold Rolls start locked. A guild member with **Officer Hub access** can choose **Unlock Gold Rolls** on the Gold Roll page and **Lock Gold Rolls** to block new sessions again. To hide the Games view, change **Settings → Modules → Raid Games** and reload the UI. [Settings](Settings)
+
 ## Start or join a Gold Roll
 
 1. Select **New Gold Roll** or type `/ttgr` or `/titangr` in WoW chat.
@@ -17,6 +19,8 @@ For a 200g round with default sign-ups, the party or raid sees these messages.
 
 If anyone is still waiting after the reminder interval, the host announces **These players still need to roll:** followed by their names.
 
+During sign-ups, TitanTools sends a halfway warning and a final 10-second warning when the join window allows. After at least two players join, the host or an officer can choose **Skip Timer and Start Rolling**. The group receives the updated roll instruction in chat.
+
 ## Result and tiebreakers
 
 The highest roller wins the difference between the highest and lowest original rolls. The lowest roller owes that gold to the winner. If the high and low rolls are 173 and 58, the payout is **115g**.
@@ -27,10 +31,12 @@ A round can end without a payout if fewer than two players join or a participant
 
 The group sees **Congratulations to [winner]! [loser] owes you [amount] gold.** Players handle the gold trade themselves.
 
-A player with **Officer Hub access** can use **Cancel all Gold Rolls in progress** for their current group. The party or raid sees **An Officer has overridden the Gold Roll session and cancelled it.** [Social and Officer Hub](Social-and-Officer-Hub)
+The host can use **Cancel Session**. A player with **Officer Hub access** can use **Cancel all Gold Rolls in progress** for their current group. The party or raid sees **An Officer has overridden the Gold Roll session and cancelled it.** [Social and Officer Hub](Social-and-Officer-Hub)
 
 ## Leaderboards and score codes
 
 Open **Leaderboards** from Gold Roll to see **Most Gold Won** and **Most Gold Lost**. These boards total completed results stored by your copy of TitanTools. They track the announced result, independently of the manual gold trade.
 
 Choose **Export Scores** to copy a versioned code containing saved game results. To merge a code from another player, open **Import Scores**, paste it, and select **Import Scores**. TitanTools reports records added and already saved. Gold Roll is the game currently contributing scores. [Commands](Commands)
+
+The official Guild Master can open **Officer Hub → Games → Reset Games Leaderboards** and select **Confirm Leaderboard Reset**. This clears all saved game results as guild clients receive the reset. Share freshly exported codes after a reset. [Social and Officer Hub](Social-and-Officer-Hub)

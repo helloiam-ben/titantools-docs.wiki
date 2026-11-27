@@ -4,7 +4,7 @@
 
 Open **Guild → Members** to see the guild roster. Search by name, class, spec, profession, rank or level. You can combine words from different fields, such as `rogue leatherworking`. **Filters** narrows the list by Level, Class and Rank. Clicking away from the filter menu keeps your selections. **Online Only** shows characters who are currently logged in. Hover the chart beside **Members** for level brackets and class counts across the full roster.
 
-Click a column heading to sort and click it again to reverse the order. Shift-click headings to add or reverse up to three sort priorities. **Reset Sort** puts the highest levels first and sorts tied levels by name A–Z.
+Click a column heading to sort and click it again to reverse the order. Shift-click headings to add or reverse up to three sort priorities. **Reset Sort** puts the highest levels first and sorts tied levels by name A–Z. TitanTools sizes the name and rank columns using your current game font.
 
 Hover a spec icon to see its name or a profession icon to see the last reported skill. Click a profession to open the character's entry in **Professions → Directory**. Primary and secondary professions show icons, reported skill and progress bars when space allows. Narrower windows reduce the display to the skill numbers or icon. Secondary professions appear in the order Cooking, Fishing, First Aid, and Lockpicking for rogues.
 

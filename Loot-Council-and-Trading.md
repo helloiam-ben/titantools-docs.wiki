@@ -2,7 +2,7 @@
 
 Open TitanTools with `/tt` or `/titan`, then select **Raid Tools → Loot Management**. The raid leader queues items, collects responses, and awards the loot. Council members can vote, and the host uses WoW’s trade window to hand over awarded items.
 
-This guide covers TitanTools dev.45. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
+This guide covers TitanTools dev.46. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
 
 ## Respond to loot
 
@@ -21,26 +21,28 @@ While the session is active, guild members can reopen **Raid Tools → Loot Mana
 
 ## Vote and award
 
-In **Loot Council**, choose an item from the item strip. The sortable table shows character, rank, response, average item level, current gear, votes, vote actions, notes, and rolls where available. Hover gear or note icons for details and a vote count to see who voted. Council members within the host’s **Dashboard access** cutoff can select **Vote** beside an eligible candidate.
+In **Loot Council**, choose an item from the item strip. The sortable table shows character, rank, response, average item level, current gear, votes, vote actions, notes, and rolls where available. Hover gear or note icons for details and a vote count to see who voted. Council members within the host’s **Dashboard access** cutoff can select **Vote** beside an eligible candidate. Your vote updates in the table as it is sent. The item strip and the winner’s row highlight awarded items.
 
-The host can right-click a raider to **Award** the item using their response, or choose **Award For** to give a configured reason. Use **Re-award** to correct a pending award before delivery. An active trade locks the affected award until the trade has resolved. The host can also change a response, use **Mark as Pass**, or **Reannounce** an item or all items to a specific player.
+The host can right-click a raider to **Award** the item using their response, or choose **Award For** to give a configured reason. Use **Re-award** to correct a pending award before delivery. An active trade locks the affected award until the trade has resolved. The host can also change a response or use **Mark as Pass**. To reopen responses for a raider, choose **Reannounce → This item to this player** or **All items to this player**. The selected responses open with a fresh timer.
 
-To request a roll, right-click the raider and choose **Roll for item → Just this player** or **All matching responses**. The selected raiders get a timed item prompt. Click **ROLL** in that prompt or in **Loot Responses** to make a game roll from 1 to 100. The result appears in the council's **Roll** column.
+To request a roll, right-click the raider and choose **Roll for item → Just this player** or **All matching responses**. The timed item prompt opens above other TitanTools windows and plays one sound when it appears. Click **ROLL** in that prompt or in **Loot Responses** to make a game roll from 1 to 100. The prompt shows your result for about three seconds, then fades. The result also appears in the council's **Roll** column.
 
 ## Trade the item
 
-1. Check the recipient and item in **Trade Queue**. When the recipient opens a WoW trade with the host, TitanTools tries to place matching awarded items in the host’s empty trade slots.
-2. For timed raid loot, the game must still allow the recipient to receive it. For ordinary items and bind-on-equip gear, TitanTools needs to identify the awarded copy and confirm that it is unbound in a stack of one.
-3. If a slot stays empty, check the item and recipient. Drag the item into the trade window yourself if WoW allows it. Matching copies, stacked items, unknown binding, and unavailable or expired timers can require a manual check.
+1. Check the recipient and item in **Trade Queue**. Click a green recipient name to open a native trade in range. The recipient can also open the trade with the host. TitanTools tries to offer awarded items in the host’s empty trade slots.
+2. TitanTools offers one eligible copy per award. It keeps identifiable copies reserved for their awards and favours the shortest remaining timer among eligible copies. The queue shows the selected copy's countdown when it can read it. An ordinary item or bind-on-equip item can auto-fill when the game confirms it is unbound in a stack of one.
+3. If a slot stays empty, check the recipient and whether the item is still tradeable. Place the item manually if WoW allows it. Stacks, unclear binding, and unavailable or expired timers can require a manual check.
 4. Review the offer and click **Trade** in the WoW window. A verified completion clears the delivered item from **Trade Queue** and records it in **Loot History**. A cancelled trade leaves the delivery pending.
 
-To remove a pending award from your queue, double-click its **×** in **Trade Queue** or its popout. Use `/tt clear trade` or `/titan clear trade` to remove unlocked pending entries together. Neither action records a delivery. Entries locked in an active trade stay queued.
+To remove a pending award from your queue, double-click its remove control in **Trade Queue** or its popout. Use `/tt clear trade` or `/titan clear trade` to remove unlocked pending entries together. Entries locked in an active trade stay queued. **Loot History** records deliveries verified through the trade window.
+
+**End Session** sends a raid warning reminding loot recipients to trade the host.
 
 ## History and settings
 
-**Loot History** can be filtered by date, recipient, and reason. It stores verified deliveries on the local client. Click a record's **×** to delete it from your local history. The host sends completed deliveries to raid clients that saw the award. Items awarded to the host are recorded when the session ends.
+**Loot History** can be filtered by date, recipient, and reason. It stores verified deliveries on the local client. Click the remove control at the end of a row to delete that local record. The host sends completed deliveries to raid clients that saw the award. Items awarded to the host are recorded when the session ends.
 
-Use **Raid Tools → Loot Management → Settings** to choose the response timer, council rank cutoff, button labels and colours, award reasons, and announcements. Click **Save Settings**. If you leave with unsaved edits, choose **Save** or **Revert**. Settings are saved locally. Each live session sends the host's saved responses, labels and colours to that session's participants. When another officer hosts, their saved settings apply. Use a settings code to share one configuration across hosts.
+Use **Raid Tools → Loot Management → Settings** to choose the response timer, council rank cutoff, button labels and colours, award reasons, and announcements. Under **Announcements**, choose **Add announcement** to add a session-start raid warning or an award message. Choose the award message’s channel in its row. Click **×** beside a message to remove it. Click **Save Settings**. If you leave with unsaved edits, choose **Save**, **Revert**, or **Stay**. Settings are saved locally. Each live session sends the host's saved responses, labels and colours to that session's participants. When another officer hosts, their saved settings apply. Use a settings code to share one configuration across hosts.
 
 | To share | Export | Import |
 | --- | --- | --- |
@@ -61,6 +63,6 @@ Choose **Raid Tools → Loot Management → Settings → Simulate Session** to p
 
 **Why didn’t an item appear in Scan Bags?** Scan Bags looks for raid-loot trade timers. Add ordinary items and unbound gear through the item field or `/tt add`.
 
-**Why didn’t TitanTools place an awarded item?** Check the recipient, empty trade slots, your cursor, and the item’s current trade eligibility. **Matching copies · check manually** means TitanTools could not identify a single copy. **Trade timer unavailable** means it could not read a timer or confirm an eligible unbound item. Review the item and use WoW’s trade window to place it if eligible.
+**Why didn’t TitanTools place an awarded item?** Check the recipient, empty trade slots, your cursor, and the item’s current trade eligibility. Verify the item in your bags and place it through WoW’s trade window if eligible. Check each copy when there are several with the same name.
 
 **Why is an award missing from history?** An award waits in **Trade Queue** until verified delivery. If you missed a completed delivery, someone who recorded it can share a **History** code. [Troubleshooting](Troubleshooting)

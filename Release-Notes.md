@@ -1,6 +1,14 @@
 # Release Notes
 
-**Current pilot:** `0.1.0-dev.45`. [Installation and download](Installation)
+**Current pilot** `0.1.0-dev.46`. [Installation and download](Installation)
+
+## 0.1.0-dev.46
+
+- **Loot Management** displays item-roll requests above other TitanTools windows and plays a sound when each request appears. After you roll, the prompt shows your result for about three seconds and fades. Council reannouncements reopen the selected responses, votes give immediate feedback, and awarded items stand out in the council. [Loot Council and Trading](Loot-Council-and-Trading)
+- **Trade Queue** shows the selected bag copy’s timer when available. Click a green recipient to open a trade, or double-click a row’s remove control to clear a pending entry. Auto-fill offers one eligible item per award and prioritises the earliest expiry among eligible copies. Review the native offer before accepting. [Loot Council and Trading](Loot-Council-and-Trading)
+- **Gold Roll** starts locked until an officer unlocks it. Hosts and officers can shorten sign-ups, the host can cancel their session, and the official Guild Master can confirm a leaderboard reset in Officer Hub. **Raid Games** is an optional view in Settings. [Raid Games](Raid-Games)
+- **Social & PVP** posts a TitanTools chat notice for a newly published addition. The list shows the addition date when recorded and keeps attribution names and removal controls aligned. [Social and Officer Hub](Social-and-Officer-Hub)
+- **Members** fits names and rank labels using the current game font, and character labels use consistent spacing across guild and loot views. **Dungeon Keys** places optional Blackrock Depths immediately after Dalaran. Queued addon whispers check that the recipient is online before sending. [Guild and Professions](Guild-and-Professions) · [Quests and Dungeon Keys](Quests-and-Dungeon-Keys)
 
 ## 0.1.0-dev.45
 

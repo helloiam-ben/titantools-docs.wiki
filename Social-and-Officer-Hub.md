@@ -1,6 +1,6 @@
 # Social & PVP and Officer Hub
 
-Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide covers TitanTools dev.45. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
+Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide covers TitanTools dev.46. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
 
 ## Guild lists and personal alerts
 
@@ -10,7 +10,9 @@ Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide
 | **Trusted Players & Guilds** | Shows people and guilds that members have recommended for future runs. |
 | **Kill on Sight** | Flags listed players or members of listed guilds when you spot them. |
 
-In **Social** or **PvP**, select **View List** to see published entries, their reasons and the recorded submitter, approver and publisher.
+In **Social** or **PvP**, select **View List** to see published entries, their reasons and the recorded submitter, approver and publisher. **Date added** shows the publication date when recorded. A dash marks an entry with an unknown date.
+
+When an addition is published, online guildmates using a compatible TitanTools build see a helmet notice in chat with the list, entry type, name and reason. The notice applies to new additions published while you are online.
 
 The guild shares the lists. Your client saves your alert preferences. Avoid starts with chat alerts and whisper labels enabled. Kill on Sight starts with both chat and on-screen alerts enabled. Change each option under its list. **Alert Sound** selects the sound played with on-screen alerts. Select **Test alert** to preview it, or use **Move alert popup**, drag the popup and select **Lock position** to save its position.
 
@@ -32,11 +34,11 @@ Open **Officer Hub → Pending Approvals**. Review the list, subject and reason,
 
 Publishers use **Pending Submissions** to **Publish** or **Reject** each approved change separately. The section opens automatically when an approved entry is ready. Feedback clears when you collapse the section or leave the hub. Guild clients receive each published update. An authorised publisher can coordinate the queue while the Guild Master is offline once that publisher has received the current permissions.
 
-**Character Claims** and **Pending Submissions** are in the left column. **Pending Approvals** and **Permission Controls** are in the right. Submission reviewers can use **Pending Approvals**, publishers can see **Pending Submissions**, and the official Guild Master alone manages **Permission Controls**. Each permission setting includes the selected guild rank and higher ranks.
+**Character Claims** and **Pending Submissions** are in the left column. **Pending Approvals**, **Permission Controls** and **Games** are in the right. Submission reviewers can use **Pending Approvals** and publishers can see **Pending Submissions**. The official Guild Master alone manages **Permission Controls** and can reset all Games leaderboards after confirming in **Games**. Each permission setting includes the selected guild rank and higher ranks. [Raid Games](Raid-Games)
 
 | Setting | What it grants |
 | --- | --- |
-| **Officer Hub access** | Open the hub, review submissions and character claims, and cancel Gold Rolls in your current group. |
+| **Officer Hub access** | Open the hub, review submissions and character claims, manage the guild’s Gold Roll lock, and skip sign-ups or cancel Gold Rolls in your current group. |
 | **Publish access** | Publish approved social-list changes. Select from ranks with Officer Hub access. |
 | **Profession export access** | Export profession data for the website. Select from ranks with Officer Hub access. |
 
