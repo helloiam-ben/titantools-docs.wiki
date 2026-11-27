@@ -1,0 +1,53 @@
+# Social & PVP and Officer Hub
+
+Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide covers TitanTools dev.44.1. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
+
+## Guild lists and personal alerts
+
+| List | What it does |
+| --- | --- |
+| **Players & Guilds to Avoid** | Flags listed players or members of listed guilds when you spot them or they join your group. It can also label their incoming whispers. |
+| **Trusted Players & Guilds** | Shows people and guilds that members have recommended for future runs. |
+| **Kill on Sight** | Flags listed players or members of listed guilds when you spot them. |
+
+In **Social** or **PvP**, select **View List** to see published entries, their reasons and the recorded submitter, approver and publisher.
+
+The guild shares the lists. Your client saves your alert preferences. Avoid starts with chat alerts and whisper labels enabled. Kill on Sight starts with both chat and on-screen alerts enabled. Change each option under its list. **Alert Sound** selects the sound played with on-screen alerts. Select **Test alert** to preview it, or use **Move alert popup**, drag the popup and select **Lock position** to save its position.
+
+Sight alerts use characters WoW exposes through targeting, mouseover and visible nameplates. A guild match needs readable guild information. An Avoid whisper can match the sender’s listed name or guild information TitanTools has observed for that sender.
+
+## Submit or remove an entry
+
+1. Select **New Submission** under the appropriate list or inside **View List**.
+2. Choose **Player** or **Guild**. Enter the character’s first name and last name if applicable, or the exact guild name. Add a short reason and select **Send for review**.
+3. To request a removal, open **View List** and select **Request removal** on the row. Enter the reason and submit it for review.
+
+Additions and removals take effect on the shared list after an officer approves them and an authorised publisher publishes the approved changes. TitanTools queues your submission locally while all authorised publishers are offline and sends it when one comes online. Your client can still show the latest published list it received.
+
+If your lists are out of date, use **Settings → Guild Data → Refresh All Data** while an authorised publisher is online. Manual refresh has a five-minute cooldown.
+
+## Review and publish
+
+Open **Officer Hub → Pending Approvals**. Review the list, subject and reason, then select **Approve for Submission** or **Reject**. Approval is required for every submission, including the Guild Master’s. TitanTools can queue decisions while all authorised publishers are offline.
+
+Publishers open **Pending Submissions** to see approved changes and select **Publish accepted changes** when ready. Guild clients receive the published update. A publisher may be able to coordinate the queue while the Guild Master is offline once that publisher has received the current permissions.
+
+The official Guild Master manages **Officer Hub → Permission Controls**. Each setting includes the selected rank and higher ranks.
+
+| Setting | What it grants |
+| --- | --- |
+| **Officer Hub access** | Open the hub and review submissions and character claims. |
+| **Publish access** | Publish approved social-list changes. Select from ranks with Officer Hub access. |
+| **Profession export access** | Export profession data for the website. Select from ranks with Officer Hub access. |
+
+Publishing defaults to the official Guild Master.
+
+## Claim and review character links
+
+From **Guild → Members**, use **My Characters → Link this character** on an alt and choose its main, or right-click your alt in the roster from your main and choose **Link**.
+
+1. Start the request from one of the characters.
+2. Log in on the other character and select **Confirm link** when the request appears. Across accounts, use **Copy code** on the request and **My Characters → Import claim code** on the other character.
+3. Once both characters have confirmed, an authorised officer opens **Officer Hub → Character Claims** and chooses **Approve link** or **Reject**. The members list shows an approved link with a chain icon. Hover over it to see the main.
+
+Confirm a link only for characters you control. The two confirmations can arrive on different days. If a claim or decision is waiting, check whether an authorised publisher is online and try **Refresh All Data**. [Troubleshooting](Troubleshooting)
