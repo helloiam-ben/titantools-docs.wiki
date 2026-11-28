@@ -2,7 +2,9 @@
 
 TitanTools brings raid loot, raid games, guild crafting, character links, dungeon keys, and quest progress together in one addon for **World of Warcraft: Forever**.
 
-**Pilot documented here** `0.1.0-dev.46`. Guild features are available to Titan OCE members. Other players with TitanTools can respond during a TitanTools raid session they join.
+**Current release** `0.1.0-dev.48.8`. [Release Notes](Release-Notes)
+
+Guild features are available to Titan OCE members. Other players with TitanTools can respond during a TitanTools raid session they join.
 
 ## Find what you need
 
@@ -18,4 +20,4 @@ TitanTools brings raid loot, raid games, guild crafting, character links, dungeo
 | Look up a slash command | [Commands](Commands) |
 | Fix a problem or check what changed | [Troubleshooting](Troubleshooting) · [Release Notes](Release-Notes) |
 
-Once installed, type `/tt` or `/titan` in WoW chat, or click the Titan helmet by the minimap.
+Once installed, type `/tt` or `/titan` in WoW chat, click the Titan helmet by the minimap, or select the helmet tab in **Guild & Communities**.

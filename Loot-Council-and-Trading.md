@@ -2,7 +2,7 @@
 
 Open TitanTools with `/tt` or `/titan`, then select **Raid Tools → Loot Management**. The raid leader queues items, collects responses, and awards the loot. Council members can vote, and the host uses WoW’s trade window to hand over awarded items.
 
-This guide covers TitanTools dev.46. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
+This guide covers TitanTools dev.48.8. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
 
 ## Respond to loot
 
@@ -15,7 +15,7 @@ While the session is active, guild members can reopen **Raid Tools → Loot Mana
 ## Start a session
 
 1. In **Raid Tools → Loot Management → Session Setup**, use **Scan Bags** to find raid loot with an active trade timer. The equivalent command is `/tt add all`.
-2. To add ordinary items or unbound bind-on-equip gear, focus the item field and Shift-click each item. You can also paste links or item IDs and click **Queue Items**. The slash command accepts links and IDs too. [Commands](Commands)
+2. To add ordinary items or unbound bind-on-equip gear, focus the item field and Shift-click each item to add it to the queue. You can also paste links or item IDs and click **Queue Items**. The slash command accepts links and IDs too. [Commands](Commands)
 3. Review the **Session queue**. Use an item’s **×** to remove it or **Clear Items** to empty the setup queue. **Handle Later** closes the separate setup window and keeps its queued items.
 4. With the items ready and no other session active, the raid leader clicks **Start Session**. TitanTools captures the raid roster at the start and sends the session to compatible clients. Players who join later can participate in the next session. **LOOT SESSION IN PROGRESS** appears while a live session is running.
 

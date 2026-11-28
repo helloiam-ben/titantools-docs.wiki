@@ -1,6 +1,15 @@
 # Release Notes
 
-**Current pilot** `0.1.0-dev.46`. [Installation and download](Installation)
+**Current release** `0.1.0-dev.48.8` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9859639) · [Installation](Installation)
+
+## 0.1.0-dev.48.8
+
+- **Social & PVP** adds a TitanTools submenu to player unit menus. Choose a player or guild for Avoid or Trusted on your faction, or KoS on the opposing faction outside battlegrounds. The movable target helmet opens player and guild KoS submissions, including in battlegrounds. Forms prefill when WoW exposes the name. Avoid and KoS warnings start off in battlegrounds. You can enable one warning per list per match. [Social and Officer Hub](Social-and-Officer-Hub)
+- **Slash commands** `/tt kos`, `/tt avoid` and `/tt trust` open a blank submission. Add `p` for the targeted player or `g` for their guild. The `/titan` alias works too. [Commands](Commands)
+- **Guild & Communities** adds a Titan helmet tab to open TitanTools. **Members** combines search with level, class, rank and character-link filters. Members, the Profession Directory, Cooldowns and Dungeon Keys can filter by **Online on Main**, **Online on Alt**, **Offline** or **No filter**. [Guild and Professions](Guild-and-Professions)
+- **Officer Hub** groups pending claims and approved character links under **Character Claims and Links**. Officers can unlink individual alts. **Profession Export** is under the collapsed **Legacy** section for permitted ranks. The minimap shortcut appears for users with Officer Hub access. [Social and Officer Hub](Social-and-Officer-Hub)
+- **Loot Management** fixes Shift-clicking items into the Session Setup queue when WoW skips its normal link insertion. [Loot Council and Trading](Loot-Council-and-Trading)
+- **Settings** lists modules in sidebar order and keeps Loot Management locked on. If WoW rejects **Check Versions** in a battleground, TitanTools retries after you leave. [Settings](Settings)
 
 ## 0.1.0-dev.46
 

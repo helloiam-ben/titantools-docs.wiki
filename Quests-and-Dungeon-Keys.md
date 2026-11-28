@@ -1,6 +1,6 @@
 # Quests and Dungeon Keys
 
-Applies to TitanTools dev.46. Open TitanTools with `/tt` or `/titan`. Choose **Quests** to track quest chains or **Guild → Dungeon Keys** to find a character who can unlock a dungeon.
+Applies to TitanTools dev.48.8. Open TitanTools with `/tt` or `/titan`. Choose **Quests** to track quest chains or **Guild → Dungeon Keys** to find a character who can unlock a dungeon.
 
 ## Quests
 
@@ -22,7 +22,7 @@ For Tier 0.5, clicking a part opens its steps and any listed prep for an unfinis
 
 ## Dungeon Keys
 
-Each tile shows how many characters can unlock that route and how many of those characters are online. Click the tile to focus the table on that dungeon. Click it again to return to all visible routes. **Filter** controls which routes appear and remembers your choices.
+Each tile shows how many characters can unlock that route and how many of those characters are online. Click the tile to focus the table on that dungeon. Click it again to return to all visible routes. **Filter** controls which routes appear and remembers your choices. The presence button cycles through **Online on Main**, **Online on Alt**, **Offline** and **No filter**.
 
 | Dungeon | Key or quest | Rogue Lockpicking | Shown by default |
 | --- | --- | ---: | --- |

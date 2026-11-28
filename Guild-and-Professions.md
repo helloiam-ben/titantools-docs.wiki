@@ -2,7 +2,7 @@
 
 ## Members
 
-Open **Guild → Members** to see the guild roster. Search by name, class, spec, profession, rank or level. You can combine words from different fields, such as `rogue leatherworking`. **Filters** narrows the list by Level, Class and Rank. Clicking away from the filter menu keeps your selections. **Online Only** shows characters who are currently logged in. Hover the chart beside **Members** for level brackets and class counts across the full roster.
+Open **Guild → Members** to see the guild roster. Search by name, class, spec, profession, rank or level. You can combine words from different fields, such as `rogue leatherworking`. **Filters** combines search with multiple **Level**, **Class** and **Rank** selections. Under **Character Links**, choose **Linked Characters** or **Unlinked Characters**. Clicking away keeps your selections. Click the presence button to cycle through **Online on Main** (the listed character is online), **Online on Alt** (a linked character is online), **Offline** and **No filter**. Hover the chart beside **Members** for level brackets and class counts across the full roster.
 
 Click a column heading to sort and click it again to reverse the order. Shift-click headings to add or reverse up to three sort priorities. **Reset Sort** puts the highest levels first and sorts tied levels by name A–Z. TitanTools sizes the name and rank columns using your current game font.
 
@@ -20,7 +20,7 @@ Hover a square to see the character's status. If the character and another linke
 
 1. From your main, right-click your alt's name in **Members**, choose **Link**, then **Send claim**. You can also start from the alt under **My Characters → Link this character**. Choose the main and click **Request link**.
 2. Log into the other character, open the claim in **My Characters**, and choose **Confirm link**. If the claim hasn't appeared there, return to **My Characters** on the character that started it and select **Copy code** beside the request. On the other character, open **My Characters → Import claim code**, paste the code, and click **Import**. Review the names before clicking **Confirm link**.
-3. After both confirmations reach the guild, an authorised reviewer opens **Officer Hub → Character Claims** and chooses **Approve link** or **Reject**. Once approved, the relationship appears under **My Characters** and the alt gains its chain icon.
+3. After both confirmations reach the guild, an authorised reviewer opens **Officer Hub → Character Claims and Links → Pending Claims** and chooses **Approve link** or **Reject**. Once approved, the relationship appears under **My Characters** and the alt gains its chain icon.
 
 The characters can confirm at different times and on different accounts. **Copy code** is available to the requester while the other character's confirmation is pending. After confirming or declining, close the result with **Close**.
 
@@ -37,12 +37,12 @@ See [Social and Officer Hub](Social-and-Officer-Hub) for the review process.
 
 ## Profession Directory
 
-Open **Professions → Directory** to find crafters. Search by recipe, material, profession or character, then select a crafter to see reported skill, specialisation if available, and known recipes. Use **Online Crafters Only** to find someone you can contact now. **View Options** controls visible professions and minimum guild rank or character level.
+Open **Professions → Directory** to find crafters. Search by recipe, material, profession or character, then select a crafter to see reported skill, specialisation if available, and known recipes. Use the presence filter to find an online crafter or a linked character you can contact. **View Options** controls visible professions and minimum guild rank or character level.
 
 Click a recipe to see its materials. Shift-click a linked item to insert it into an active game field that accepts item links. Right-click a recipe or material to open a copyable **Wowhead link**. Open your own profession window to share your learned recipes. **Settings → Guild Data → Refresh All Data** requests current guild data and has a five-minute cooldown.
 
 ## Profession Cooldowns
 
-Open **Professions → Cooldowns**. Use **Cooldown Filter** to choose which cooldowns appear. Click a summary tile to focus on one cooldown, or click a column heading to sort by character or time remaining. Click the heading again to reverse the order. **Online only** limits the table to characters who are logged in.
+Open **Professions → Cooldowns**. Use **Cooldown Filter** to choose which cooldowns appear. Click a summary tile to focus on one cooldown, or click a column heading to sort by character or time remaining. Click the heading again to reverse the order. Use the presence button to filter by the listed character or their linked characters.
 
 A green **Ready** means the character reported the cooldown as available. A timer shows how long remains on the reported cooldown. **Unlearned** means the character reported that they can learn the recipe and haven't learned it yet. A blank cell means there is no confirmed current status. Hover the cell for report details.
