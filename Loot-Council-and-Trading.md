@@ -2,7 +2,7 @@
 
 Open TitanTools with `/tt` or `/titan`, then select **Raid Tools → Loot Management**. The raid leader queues items, collects responses, and awards the loot. Council members can vote, and the host uses WoW’s trade window to hand over awarded items.
 
-This guide covers TitanTools dev.48.8. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
+This guide covers TitanTools dev.51.2. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
 
 ## Respond to loot
 
@@ -11,6 +11,15 @@ This guide covers TitanTools dev.48.8. Live hosting requires a verified member o
 3. Click a response to send it. The host sets the response labels and colours. **Pass** is always available. Each answered item leaves the response window.
 
 While the session is active, guild members can reopen **Raid Tools → Loot Management → Loot Responses**. Guests can use `/tt` or `/titan` to reopen the response window.
+
+## Why an item may be missing from your loot prompt
+
+TitanTools uses your class and the item information available from WoW Forever to decide which gear appears in your response window. In Loot Council, hover over the eligibility icon next to an item to see how TitanTools classified it and which classes qualify.
+
+- **Class and proficiency.** TitanTools checks the classes printed on the item and its weapon, armour, shield or relic type. The weapon table follows Forever rules, so rogues qualify for one-handed axes, including Iceblade Hacker, when the item has no other class restriction.
+- **Relevant stats.** For weapons and armour with recognised stats, TitanTools checks whether at least one of the item's physical, spell or healing stat groups fits the class. If the game supplies too little information to decide, the item stays eligible unless a known restriction applies.
+- **Trinkets and other items.** Trinkets can have useful effects that do not appear as standard stats. TitanTools keeps them eligible unless the item lists a class restriction. Class restrictions also apply to other items that list them.
+- **Specialisation guidance.** Any spec suitability shown in the tooltip is advice. It does not affect which raiders receive the item in their response prompt.
 
 ## Start a session
 
@@ -21,7 +30,9 @@ While the session is active, guild members can reopen **Raid Tools → Loot Mana
 
 ## Vote and award
 
-In **Loot Council**, choose an item from the item strip. The sortable table shows character, rank, response, average item level, current gear, votes, vote actions, notes, and rolls where available. Hover gear or note icons for details and a vote count to see who voted. Council members within the host’s **Dashboard access** cutoff can select **Vote** beside an eligible candidate. Your vote updates in the table as it is sent. The item strip and the winner’s row highlight awarded items.
+In **Loot Council**, choose an item from the item strip. The sortable table shows character, rank, response, average item level, current gear, votes, vote actions, notes, rolls and the time since each raider's last award. Hover gear or note icons for details and a vote count to see who voted. Council members within the host’s **Dashboard access** cutoff can select **Vote** beside an eligible candidate. Your vote updates in the table as it is sent. The item strip and the winner’s row highlight awarded items.
+
+Council members can hover over a raider's **Last Item** in Loot Council to see up to five recent awards, including loot assigned earlier in the current session. The age uses whole days since the award. Older imported entries may have only a trade date or no date. The column uses awards this client has recorded or imported from a Loot History export.
 
 The host can right-click a raider to **Award** the item using their response, or choose **Award For** to give a configured reason. Use **Re-award** to correct a pending award before delivery. An active trade locks the affected award until the trade has resolved. The host can also change a response or use **Mark as Pass**. To reopen responses for a raider, choose **Reannounce → This item to this player** or **All items to this player**. The selected responses open with a fresh timer.
 
@@ -34,7 +45,7 @@ To request a roll, right-click the raider and choose **Roll for item → Just th
 3. If a slot stays empty, check the recipient and whether the item is still tradeable. Place the item manually if WoW allows it. Stacks, unclear binding, and unavailable or expired timers can require a manual check.
 4. Review the offer and click **Trade** in the WoW window. A verified completion clears the delivered item from **Trade Queue** and records it in **Loot History**. A cancelled trade leaves the delivery pending.
 
-To remove a pending award from your queue, double-click its remove control in **Trade Queue** or its popout. Use `/tt clear trade` or `/titan clear trade` to remove unlocked pending entries together. Entries locked in an active trade stay queued. **Loot History** records deliveries verified through the trade window.
+Use `/tt trade` to reopen the Trade Queue popout. To remove a pending award from your queue, double-click its remove control in **Trade Queue** or its popout. Use `/tt clear trade` or `/titan clear trade` to remove unlocked pending entries together. Entries locked in an active trade stay queued. **Loot History** records deliveries verified through the trade window.
 
 **End Session** sends a raid warning reminding loot recipients to trade the host.
 

@@ -1,6 +1,15 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.48.8` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9859639) · [Installation](Installation)
+**Current release** `0.1.0-dev.51.2` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9867851) · [Installation](Installation)
+
+## 0.1.0-dev.51.2
+
+- **Loot Council and trading.** Use **Last Item** to see when each raider last received loot. Hover it for their five most recent awards, including this session. Awards are matched to the raid roster across supported name formats, with one tooltip line per item. Check class eligibility and spec guidance beside the item. Forever rogues qualify for one-handed axes. Reopen the Trade Queue with `/tt trade`, clear completed trades automatically, reopen recent sessions, and reassign loot or delegate trade to the person holding it. [Loot Council and Trading](Loot-Council-and-Trading)
+- **Professions.** Track your own or another crafter's cooldown, check local ready times and get login reminders. Expand nested materials and export top-level or selected quantities to Auctionator. The Materials toolbar fits its labels, and the shopping review sizes itself to its items with compact quantity fields. If a skill rank comes through without recipes, the directory explains how the crafter can send them.
+- **Members and Officer Hub.** Use right-click actions, favourites and private notes. Choose whether offline alts show as blue. Officers can review pending character claims, approve chained links and search collapsible character groups. My Characters supports choosing a main and preparing claims for known characters on the same account.
+- **List alerts.** Scale the movable list alert stack, choose its direction and tune repeat delays and alert spacing. Mute individual players or guilds. Kill on Sight alerts identify the matched player or guild, and alert chats use colour for TitanTools and the alert type.
+- **Games.** Play WoW Trivia solo or with a party or raid. The 64-question bank awards half credit for recognised partial answers and full credit for complete answers. Players can whisper answers to the host. Raid games start locked until the raid leader or an authorised officer unlocks them.
+- **Settings and chat.** Check guild and group versions separately, including your own version. Search boxes have a small red clear button. TitanTools slash commands wait for WoW to finish handling chat input. CurseForge releases send automatic update notices while private test builds stay quiet.
 
 ## 0.1.0-dev.48.8
 
