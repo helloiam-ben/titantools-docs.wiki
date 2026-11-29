@@ -2,7 +2,7 @@
 
 ## Get the current release
 
-**TitanTools 0.1.0-dev.51.2** supports **World of Warcraft: Forever 1.60.1**. Install or update TitanTools in the CurseForge app, or download the ZIP for a manual install. [TitanTools 0.1.0-dev.51.2 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/9867851)
+**TitanTools 0.1.0-dev.53.6** supports **World of Warcraft: Forever 1.60.1**. Install or update TitanTools in the CurseForge app, or download the ZIP for a manual install. [TitanTools 0.1.0-dev.53.6 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/9885108)
 
 ### Install from the ZIP
 
@@ -19,10 +19,11 @@ For a manual update, exit the game and replace the existing `Interface/AddOns/Ti
 
 - **Raiders** can answer item prompts through **Raid Tools → Loot Management → Loot Responses**. Open TitanTools to reopen responses during an active session.
 - **Crafters** can open their profession windows once to let TitanTools see the recipes the game has loaded. Recipes and other guild reports sync in the background when eligible guildmates are using TitanTools.
-- **Guild members** can start in **Guild → Members**. Use **Settings → Guild Data → Refresh All Data** when you need a fresh set of guild reports.
+- **Guild members** can start in **Guild → Members**. Use **Settings → Performance and Data → Data → Refresh Guild Data** when you need a fresh set of guild reports.
 
 ## Previous releases and pilot builds
 
+- [TitanTools 0.1.0-dev.51.2 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/9867851)
 - [TitanTools 0.1.0-dev.48.8 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/9859639)
 - [TitanTools 0.1.0-dev.46](https://titan-tools-pilot-download-28.workspace-911365.chatgpt.site/66483e886618d64b735766d5bf577655/TitanTools-0.1.0-dev.46.zip)
 - [TitanTools 0.1.0-dev.45](https://titan-tools-pilot-download-28.workspace-911365.chatgpt.site/6ced2e8d3541bfe9d8ce0c6e6282bd61/TitanTools-0.1.0-dev.45.zip)

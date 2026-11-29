@@ -10,7 +10,7 @@ Check **Settings → Modules**, enable the page, then `/reload`. The pilot’s g
 
 ## A recipe, key or quest report looks stale
 
-A guildmate's row can reflect the latest report your client received. For recipes you know, open the relevant profession window and let its recipes load. For another member's data, check the report age, then use **Refresh All Data** in Settings when available. Blank or missing information can mean a character has yet to report. [Guild and Professions](Guild-and-Professions) · [Quests and Dungeon Keys](Quests-and-Dungeon-Keys)
+A guildmate's row can reflect the latest report your client received. For recipes you know, open the relevant profession window and let its recipes load. For another member's data, check the report age, then use **Settings → Performance and Data → Data → Refresh Guild Data** when available. Blank or missing information can mean a character has yet to report. [Guild and Professions](Guild-and-Professions) · [Quests and Dungeon Keys](Quests-and-Dungeon-Keys)
 
 ## A raid item did not appear in the trade window
 

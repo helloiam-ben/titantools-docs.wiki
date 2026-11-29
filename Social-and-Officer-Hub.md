@@ -1,6 +1,6 @@
 # Social & PVP and Officer Hub
 
-Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide covers TitanTools dev.48.8. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
+Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. The social lists and Officer Hub are available within the supported pilot guild. [Installation](Installation)
 
 ## Guild lists and personal alerts
 
@@ -10,11 +10,13 @@ Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. This guide
 | **Trusted Players & Guilds** | Shows people and guilds that members have recommended for future runs. |
 | **Kill on Sight** | Flags listed players or members of listed guilds when you spot them. |
 
-In **Social** or **PvP**, select **View List** to see published entries, their reasons and the recorded submitter, approver and publisher. **Date added** shows the publication date when recorded. A dash marks an entry with an unknown date.
+In **Social** or **PvP**, select **View List** to see entries, reasons and the recorded submitter, approver and publisher. Search the list, use **Filter** to choose **Player** or **Guild**, or click a column heading to sort. Names match regardless of capitalisation. **Date added** shows the publication date when recorded. A dash marks an unknown date.
 
 When an addition is published, online guildmates using a compatible TitanTools build see a helmet notice in chat with the list, entry type, name and reason. The notice applies to new additions published while you are online.
 
-The guild shares the lists. Your client saves your alert preferences. Avoid starts with chat alerts and whisper labels enabled. Kill on Sight starts with both chat and on-screen alerts enabled. Change each option under its list. **Alert Sound** selects the sound played with on-screen alerts. Select **Test alert** to preview it, or use **Move alert popup**, drag the popup and select **Lock position** to save its position.
+The guild shares the lists. TitanTools keeps your alert preferences on your client. Use the row’s cog menu and choose **Mute alerts** to silence an individual Avoid or Kill on Sight entry. Use **List Alert Settings** to set alert timing and size or move the header. The controls on the header change the stack direction, lock its position or hide it. Right-click an alert to dismiss it. Left-click to target the spotted player when WoW allows it.
+
+Avoid starts with chat alerts and whisper labels enabled. Kill on Sight starts with both chat and on-screen alerts enabled. **Alert Sound** selects the sound played with on-screen alerts. Use **Test alert** to preview it.
 
 **Disable warnings in Battlegrounds** is enabled by default for Avoid and KoS. Untick it to allow one warning from that list per match.
 
@@ -30,11 +32,11 @@ To enter a name manually:
 
 1. Select **New Submission** under the appropriate list or inside **View List**.
 2. Choose **Player** or **Guild**. Enter the character’s first name and last name if applicable, or the exact guild name. Add a short reason and select **Send for review**.
-3. To request a removal, open **View List** and select **Request removal** on the row. Enter the reason and submit it for review.
+3. To request a removal, open **View List**, click the cog on the row, then select **Request removal**. Enter the reason and submit it for review.
 
-Additions and removals take effect on the shared list after an officer approves them and an authorised publisher publishes the approved changes. TitanTools queues your submission locally while all authorised publishers are offline and sends it when one comes online. Your client can still show the latest published list it received.
+Additions and removals take effect on the shared list after an officer approves them and an authorised publisher publishes the approved changes. TitanTools queues your submission locally while all authorised publishers are offline and sends it when one comes online. Your client can still show its last verified list. It can also show a guildmate’s newer saved copy as read-only until a publisher verifies it. The read-only copy does not drive alerts.
 
-If your lists are out of date, use **Settings → Guild Data → Refresh All Data** while an authorised publisher is online. Manual refresh has a five-minute cooldown.
+If your lists are out of date, use **Settings → Performance and Data → Data → Refresh Guild Data**. Manual refresh has a five-minute cooldown.
 
 ## Review and publish
 
@@ -62,4 +64,4 @@ From **Guild → Members**, use **My Characters → Link this character** on an 
 
 In **Character Claims and Links → Linked Characters**, officers can see each main with their linked alts. Select **Unlink** and confirm beside the alt to remove that individual link.
 
-Confirm a link only for characters you control. The two confirmations can arrive on different days. If a claim is waiting, check whether an authorised publisher is online and try **Refresh All Data**. An officer needs an online publisher to receive a claim decision. [Guild and Professions](Guild-and-Professions) · [Troubleshooting](Troubleshooting)
+Confirm a link only for characters you control. The two confirmations can arrive on different days. If a claim is waiting, check whether an authorised publisher is online and try **Refresh Guild Data**. An officer needs an online publisher to receive a claim decision. [Guild and Professions](Guild-and-Professions) · [Troubleshooting](Troubleshooting)

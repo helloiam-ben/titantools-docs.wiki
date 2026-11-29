@@ -1,6 +1,44 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.51.2` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9867851) · [Installation](Installation)
+**Current release** `0.1.0-dev.53.6` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9885108) · [Installation](Installation)
+
+## 0.1.0-dev.53.6
+
+### Major Changes since dev.51.2
+
+#### Professions
+
+**Cooldowns**
+
+- Choose which of your cooldowns remind you on login. Use **Tracked Cooldowns** to see the timers you follow for yourself and your guildmates.
+
+**Recipe Refresh Reminders**
+
+- Get a reminder when your recipe data is more than a week old. Use the buttons in the reminder to open and close each profession window and sync your recipes with the guild.
+
+#### Social & PVP
+
+**Watch Lists**
+
+- Guildmates can share their saved copies of the watch lists while authorised publishers are offline. Publishing changes still requires permission.
+- Search, filter and sort the lists. Player and guild names stay on one line and match regardless of capitalisation.
+- Use **Mute alerts** in the Avoid or Kill on Sight row menu to silence alerts for a specific player or guild.
+- Right-click an alert to dismiss it. Left-click to target the spotted player when available.
+
+#### Settings
+
+**Interface**
+
+- Turn off profession sync reminders and update changelog pop-ups independently.
+
+**Performance and Data**
+
+- Refresh guild data and check network activity in one place. Hover over CPU and memory to compare TitanTools with your other addons, or over **Estimated saved data** to see what takes up the most space.
+
+#### Performance Improvements
+
+- Removed Camp features and Campfire kits from cooldown tracking, reducing the items and spells TitanTools checks and shares with the guild.
+- Watch List search reuses previously prepared text for unchanged entries, reducing work as you type.
 
 ## 0.1.0-dev.51.2
 

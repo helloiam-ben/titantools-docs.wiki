@@ -39,10 +39,14 @@ See [Social and Officer Hub](Social-and-Officer-Hub) for the review process.
 
 Open **Professions → Directory** to find crafters. Search by recipe, material, profession or character, then select a crafter to see reported skill, specialisation if available, and known recipes. Use the presence filter to find an online crafter or a linked character you can contact. **View Options** controls visible professions and minimum guild rank or character level.
 
-Click a recipe to see its materials. Shift-click a linked item to insert it into an active game field that accepts item links. Right-click a recipe or material to open a copyable **Wowhead link**. Open your own profession window to share your learned recipes. **Settings → Guild Data → Refresh All Data** requests current guild data and has a five-minute cooldown.
+Click a recipe to see its materials. Shift-click a linked item to insert it into an active game field that accepts item links. Right-click a recipe or material to open a copyable **Wowhead link**. Open your own profession window to share your learned recipes. **Settings → Performance and Data → Data → Refresh Guild Data** requests current guild data and has a five-minute cooldown.
+
+When your recipe data is more than a week old, TitanTools can remind you on login. Click a profession to open its window, then click the same button once the bar fills to close it. Expand **Since you’re here, you could also refresh these…** for other professions. Turn reminders off under **Settings → Interface**.
 
 ## Profession Cooldowns
 
-Open **Professions → Cooldowns**. Use **Cooldown Filter** to choose which cooldowns appear. Click a summary tile to focus on one cooldown, or click a column heading to sort by character or time remaining. Click the heading again to reverse the order. Use the presence button to filter by the listed character or their linked characters.
+Open **Professions → Cooldowns**. Use **Filter** to choose which cooldowns appear or select **Tracked Cooldowns** to see the timers you follow. Click a summary tile to focus on one cooldown, or click a column heading to sort by character or time remaining. Click the heading again to reverse the order. Use the presence button to filter by the listed character or their linked characters.
 
 A green **Ready** means the character reported the cooldown as available. A timer shows how long remains on the reported cooldown. **Unlearned** means the character reported that they can learn the recipe and haven't learned it yet. A blank cell means there is no confirmed current status. Hover the cell for report details.
+
+Use **Alert me for my cooldowns** to choose which of your own cooldowns to track. Right-click a cooldown in the table to track or stop tracking it. A tick beside the timer marks a tracked cooldown. TitanTools can remind you on login when a tracked cooldown is ready.
