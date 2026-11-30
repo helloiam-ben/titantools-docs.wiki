@@ -51,7 +51,7 @@ Use `/tt trade` to reopen the Trade Queue popout. To remove a pending award from
 
 ## History and settings
 
-**Loot History** can be filtered by date, recipient, and reason. It stores verified deliveries on the local client. Click the remove control at the end of a row to delete that local record. The host sends completed deliveries to raid clients that saw the award. Items awarded to the host are recorded when the session ends.
+**Loot History** shows recipients’ full character names in the table and exports. You can filter the table by date, recipient, and reason. It stores verified deliveries on the local client. Click the remove control at the end of a row to delete that local record. The host sends completed deliveries to raid clients that saw the award. Items awarded to the host are recorded when the session ends.
 
 Use **Raid Tools → Loot Management → Settings** to choose the response timer, council rank cutoff, button labels and colours, award reasons, and announcements. Under **Announcements**, choose **Add announcement** to add a session-start raid warning or an award message. Choose the award message’s channel in its row. Click **×** beside a message to remove it. Click **Save Settings**. If you leave with unsaved edits, choose **Save**, **Revert**, or **Stay**. Settings are saved locally. Each live session sends the host's saved responses, labels and colours to that session's participants. When another officer hosts, their saved settings apply. Use a settings code to share one configuration across hosts.
 

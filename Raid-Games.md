@@ -1,15 +1,15 @@
 # Raid Games
 
-Open **Raid Tools → Games → Gold Roll** to run a Gold Roll or see its leaderboards. **WoW Trivia** is marked **Coming soon**. Gold Roll hosting is available within the supported pilot guild.
+Open **Raid Tools → Games → Gold Roll** to run a Gold Roll or see its leaderboards. **WoW Trivia** is also available from Games. Gold Roll hosting is available within the supported pilot guild.
 
-Gold Rolls start locked. A guild member with **Officer Hub access** can choose **Unlock Gold Rolls** on the Gold Roll page and **Lock Gold Rolls** to block new sessions again. To hide the Games view, change **Settings → Modules → Raid Games** and reload the UI. [Settings](Settings)
+Games start locked in a raid. The raid leader or a guild member with **Officer Hub access** can choose **Unlock Games** on the Games page and **Lock Games** to lock the tiles again. To hide the Games view, change **Settings → Modules → Raid Games** and reload the UI. [Settings](Settings)
 
 ## Start or join a Gold Roll
 
 1. Select **New Gold Roll** or type `/ttgr` or `/titangr` in WoW chat.
 2. Choose your current **Party** or **Raid** and enter a wager in whole gold. The setup starts at **200g**, a **90-second** sign-up window, and a **20-second** roll reminder. You can change all three. Select **Start** when your group is ready.
 3. In the announced chat channel, type `1` to join or `-1` to withdraw before sign-ups close. The host can follow the joined list in the addon. At least two players must join. Group members can participate through chat even without the addon.
-4. At the end of sign-ups, roll the announced amount. In a 200g round, type `/roll 200` in WoW chat or click **Roll** when it appears. The live table shows who's rolled and who's waiting.
+4. At the end of sign-ups, roll the announced amount. In a 200g round, type `/roll 200` in WoW chat or click **Roll** when eligible. The dashboard highlights your character, sorts current rolls highest first, and shows who’s still waiting. If your roll doesn’t register, the button becomes available again.
 
 For a 200g round with default sign-ups, the party or raid sees these messages.
 
@@ -17,7 +17,7 @@ For a 200g round with default sign-ups, the party or raid sees these messages.
 >
 > Time's up! Everyone type /roll 200 now!
 
-If anyone is still waiting after the reminder interval, the host announces **These players still need to roll:** followed by their names.
+The dashboard counts down to the reminder. If anyone is still waiting when that countdown ends, the host announces **These players still need to roll:** followed by their names.
 
 During sign-ups, TitanTools sends a halfway warning and a final 10-second warning when the join window allows. After at least two players join, the host or an officer can choose **Skip Timer and Start Rolling**. The group receives the updated roll instruction in chat.
 

@@ -1,6 +1,63 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.53.6` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9885108) · [Installation](Installation)
+**Current release** `0.1.0-dev.54.12` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9939054) · [Installation](Installation)
+
+## 0.1.0-dev.54.12
+
+### Major Changes since dev.53.6
+
+#### Guild
+
+**Character Profiles**
+
+- Click a name in Members to open a profile beside the roster. See the character’s raid readiness, professions, linked characters, and Armory and Warcraft Logs links. Players can edit their own Discord handle, and anyone with Officer Hub access can edit it for them.
+
+**Scoreboard**
+
+- See the guild’s top five for Honorable Kills, Boss Kills, Battlegrounds Won, Quests Completed, Deaths from Falling, and Critters Killed.
+
+#### Professions
+
+**Recipe Directory and Refresh**
+
+- Recipe names, crafted items and materials now come from WoW. Previously shared recipe lists still work.
+- Open or switch professions from the login reminder. Use the same button to close the profession window after it loads. Completed refreshes are marked as you go.
+
+**Cooldowns**
+
+- Dropping a profession clears its cooldowns and personal reminders. Guildmates stop seeing the old timers after the profession update syncs.
+
+#### Quests
+
+- Open a quest to see who’s complete, in progress or yet to start. Sort the roster and filter by status, guild rank and minimum level.
+- Tier 0.5 opens as one entry with four parts and a class gear preview. Unconfirmed tracks start hidden, and TitanTools remembers your filter choices.
+
+#### Raid Tools
+
+**Gold Roll**
+
+- The dashboard ranks rolls highest first, highlights your character in green, and counts down to the roll reminder. The Roll button stays visible during rolling. Eligible players can retry if their roll doesn’t register.
+
+**Loot History**
+
+- Full character names appear as recipients in Loot History and its exports.
+
+#### Social & PVP
+
+**Watch Lists and Officer Hub**
+
+- The Trusted list opens correctly. New list announcements and Officer Hub submissions show the player or guild, the reason, and who submitted it.
+- Kill on Sight now uses entries published by your guild. The built-in entry has been removed.
+
+#### Interface
+
+- Open TitanTools in combat with a warning in the window and chat. Set your interface scale with the slider or enter a percentage, then click Apply.
+- Login and cooldown popups are smaller and sit higher on the screen. Addon Versions shows a scrollbar when its results need one.
+- Links and export codes open preselected for Ctrl+C or Cmd+C. Use Select All if you need to reselect the text.
+
+#### Performance Improvements
+
+- Replaced the bundled recipe catalogue with on-demand lookups in WoW, reducing the amount of recipe data shipped with the addon.
 
 ## 0.1.0-dev.53.6
 

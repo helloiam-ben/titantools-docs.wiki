@@ -16,6 +16,10 @@ Hover a spec icon to see its name or a profession icon to see the last reported 
 
 Hover a square to see the character's status. If the character and another linked character are both online, the tooltip adds **Also Online on** followed by the name. Hover an alt's chain icon to see its approved main. A pending claim marker shows the request status and opens its details when selected.
 
+### Character profiles
+
+Click a name in **Guild → Members** to open their profile beside the roster. **Raiding** shows the character’s own readiness. **Professions** shows reported skills and opens their directory entries. **Other Characters** shows approved links. **Links** has copyable Armory and Warcraft Logs URLs and the player’s Discord handle. Players can edit their own handle, and anyone with Officer Hub access can edit it for them.
+
 ### Link a main and alt
 
 1. From your main, right-click your alt's name in **Members**, choose **Link**, then **Send claim**. You can also start from the alt under **My Characters → Link this character**. Choose the main and click **Request link**.
@@ -35,13 +39,17 @@ The characters can confirm at different times and on different accounts. **Copy 
 
 See [Social and Officer Hub](Social-and-Officer-Hub) for the review process.
 
+## Scoreboard
+
+Open **Guild → Scoreboard** to see the top five characters in six lifetime statistics from Forever. The categories are Honorable Kills, Boss Kills, Battlegrounds Won, Quests Completed, Deaths from Falling, and Critters Killed.
+
 ## Profession Directory
 
 Open **Professions → Directory** to find crafters. Search by recipe, material, profession or character, then select a crafter to see reported skill, specialisation if available, and known recipes. Use the presence filter to find an online crafter or a linked character you can contact. **View Options** controls visible professions and minimum guild rank or character level.
 
 Click a recipe to see its materials. Shift-click a linked item to insert it into an active game field that accepts item links. Right-click a recipe or material to open a copyable **Wowhead link**. Open your own profession window to share your learned recipes. **Settings → Performance and Data → Data → Refresh Guild Data** requests current guild data and has a five-minute cooldown.
 
-When your recipe data is more than a week old, TitanTools can remind you on login. Click a profession to open its window, then click the same button once the bar fills to close it. Expand **Since you’re here, you could also refresh these…** for other professions. Turn reminders off under **Settings → Interface**.
+When your recipe data is more than a week old, TitanTools can remind you on login. Click a profession to open or switch to its window, then use the same button once the bar fills to close it. Finished refreshes are marked and fade out. When an overdue profession appears, expand **Since you’re here, you could also refresh these…** for any recently refreshed professions. Turn reminders off under **Settings → Interface**.
 
 ## Profession Cooldowns
 
@@ -49,4 +57,4 @@ Open **Professions → Cooldowns**. Use **Filter** to choose which cooldowns app
 
 A green **Ready** means the character reported the cooldown as available. A timer shows how long remains on the reported cooldown. **Unlearned** means the character reported that they can learn the recipe and haven't learned it yet. A blank cell means there is no confirmed current status. Hover the cell for report details.
 
-Use **Alert me for my cooldowns** to choose which of your own cooldowns to track. Right-click a cooldown in the table to track or stop tracking it. A tick beside the timer marks a tracked cooldown. TitanTools can remind you on login when a tracked cooldown is ready.
+Use **Alert me for my cooldowns** to choose which of your own cooldowns to track. Right-click a cooldown in the table to track or stop tracking it. A tick beside the timer marks a tracked cooldown. TitanTools can remind you on login when a tracked cooldown is ready. Dropping a profession clears its cooldowns and personal reminders.

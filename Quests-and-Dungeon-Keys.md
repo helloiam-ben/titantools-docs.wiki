@@ -1,24 +1,18 @@
 # Quests and Dungeon Keys
 
-Applies to TitanTools dev.48.8. Open TitanTools with `/tt` or `/titan`. Choose **Quests** to track quest chains or **Guild → Dungeon Keys** to find a character who can unlock a dungeon.
+Open TitanTools with `/tt` or `/titan`. Choose **Quests** to track quest chains or **Guild → Dungeon Keys** to find a character who can unlock a dungeon.
 
 ## Quests
 
-The overview starts in tile view. Choose **Table View** for the same tracks and counts in a table, or **Tile View** to switch back. Use **Filter** to choose which tracks to show in either layout. **Show Complete** starts on. Turn it off to hide overview entries and individual quest steps your character has completed. TitanTools remembers these choices.
-
-**Raid Attunements** shows Onyxia's Lair, (TBC) Molten Core, (TBC) Aqual Quintessence, (TBC) Blackwing Lair and (TBC) Naxxramas. **Tier 0.5** splits the dungeon set chain into Bracers, Belt & Gloves, Boots, Legs & Shoulders, and Helm & Chest. Select either group heading to collapse or expand it. Expand **More Quests** for Scepter of the Shifting Sands. Groups with no visible tracks stay hidden.
+The overview starts in tile view. Choose **Table View** for the same tracks and counts in a table. **Filter** remembers which tracks you show, and tracks marked **Unconfirmed** start hidden. Turn off **Show Complete** to hide tracks your character has completed.
 
 ### Check guild progress
 
-The status beside a track name is your character's progress. **Completed**, **In Progress** and **Not Started** counts cover eligible guild characters, including yours if it meets the filters. The overview counts characters who have yet to report under **Not Started**. Step details use reports for that specific step.
+Click a quest tile or table row to open its guild progress table. The table starts with completed characters first. Click a column heading to change the sort. Use **Filter** to select **Completed**, **In Progress**, or **Not Started**. You can choose more than one status. **Options** sets the minimum level and guild rank. The defaults are level 60 and any guild rank.
 
-Open **Options** to change the minimum character level from the default of 60, or choose a minimum guild rank. The rank filter starts at **Any guild rank**. Selecting a rank includes that rank and all higher ranks.
+### Tier 0.5
 
-### Open a quest chain or inspect Tier 0.5 gear
-
-Click a tile or table row to open its quest chain. Click a step to see available objectives and **Guild Progress**. Expand **Completed**, **On This Step** or **Not Started** to see names and report ages. Use **Back to Quests** to return to the overview.
-
-For Tier 0.5, clicking a part opens its steps and any listed prep for an unfinished part, including gold and items. Click the class helmet beside the **Tier 0.5** heading to see your class's reward sets, grouped by part. Hover an item for its in-game tooltip. Right-click a linked item or quest to open a copyable Wowhead URL.
+Open **Tier 0.5** to see the four parts. Select a part to open its guild progress table. The Tier 0.5 overview shares the **Show Complete** setting with Quests. Choose **View Tier 0.5 gear** to preview your class rewards.
 
 ## Dungeon Keys
 
@@ -36,4 +30,4 @@ Each tile shows how many characters can unlock that route and how many of those 
 
 Hover **Can Unlock** to see the reason. Depending on the route, TitanTools checks for a key in bags, a completed key quest or sufficient Rogue Lockpicking. A blank cell means the directory has no positive unlock evidence for that character and route. A green marker shows the character is online. A blue marker means the character is offline and a linked character is online. Hover the presence square to see who.
 
-Guild reports update in the background. To request fresh data, use **Settings → Guild Data → Refresh All Data**. The manual refresh has a five-minute cooldown.
+Guild reports update in the background. To request fresh data, use **Settings → Performance and Data → Data → Refresh Guild Data**. The manual refresh has a five-minute cooldown.

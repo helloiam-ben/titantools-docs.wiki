@@ -12,7 +12,7 @@ Open TitanTools with `/tt` or `/titan`, then select **Social & PVP**. The social
 
 In **Social** or **PvP**, select **View List** to see entries, reasons and the recorded submitter, approver and publisher. Search the list, use **Filter** to choose **Player** or **Guild**, or click a column heading to sort. Names match regardless of capitalisation. **Date added** shows the publication date when recorded. A dash marks an unknown date.
 
-When an addition is published, online guildmates using a compatible TitanTools build see a helmet notice in chat with the list, entry type, name and reason. The notice applies to new additions published while you are online.
+When an addition is published, online guildmates using a compatible TitanTools build see a helmet notice in chat with the list, player or guild name, reason and submitter. The labels are gold. The notice applies to new additions published while you are online.
 
 The guild shares the lists. TitanTools keeps your alert preferences on your client. Use the row’s cog menu and choose **Mute alerts** to silence an individual Avoid or Kill on Sight entry. Use **List Alert Settings** to set alert timing and size or move the header. The controls on the header change the stack direction, lock its position or hide it. Right-click an alert to dismiss it. Left-click to target the spotted player when WoW allows it.
 
@@ -40,7 +40,7 @@ If your lists are out of date, use **Settings → Performance and Data → Data 
 
 ## Review and publish
 
-Open **Officer Hub → Pending Approvals**. Review the list, subject and reason, then select **Approve for Submission** or **Reject**. Approval is required for every submission, including the Guild Master’s. TitanTools can queue decisions while all authorised publishers are offline.
+Open **Officer Hub → Pending Approvals**. Review the list, subject, reason and submitter, then select **Approve for Submission** or **Reject**. Approval is required for every submission, including the Guild Master’s. TitanTools can queue decisions while all authorised publishers are offline.
 
 Publishers use **Pending Submissions** to **Publish** or **Reject** each approved change separately. The section opens automatically when an approved entry is ready. Feedback clears when you collapse the section or leave the hub. Guild clients receive each published update. An authorised publisher can coordinate the queue while the Guild Master is offline once that publisher has received the current permissions.
 
