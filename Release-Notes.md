@@ -1,6 +1,60 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.54.12` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/9939054) · [Installation](Installation)
+**Current release** `0.1.0-dev.56` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10051932) · [Installation](Installation)
+
+## 0.1.0-dev.56
+
+### Major Changes since dev.54.12
+
+#### Games
+
+**Titan Coin Games**
+
+- Play Free Play Roulette, Blackjack and Gilded Forge Pokies. **Disabled by default.** Enable **Titan Coin Games** in **Settings → Modules**, then run `/reload`.
+- Roulette and Blackjack run automatically when players sit down and start betting. The lobby shows table status and available seats. If you browse away while seated, a banner takes you back to your table.
+- All three games share one Titan Coin wallet. You start with **1,000 coins**. At zero, you can claim **250 coins from Wallet once every 24 hours**.
+- Gilded Forge highlights winning paylines and shows the payout. Hover to see the net change, or check your stake, payout and net change together in Wallet history. Four Forge Sigils unlock a choice of free spins or forge chests.
+
+**Other Games**
+
+- Gold Roll and WoW Trivia now live under **Games → Other Games**. Raid leaders, raid assistants and officers with Officer Hub access can manage the raid games lock.
+
+#### Raid Tools
+
+**Raid Rosters**
+
+- Officers can import all 10-, 20- and 40-man teams from Titan Raid Tracker in one go. Guild members can browse the shared rosters, and the latest import stays after `/reload`. Officers can replace it with a fresh import or clear it for the guild.
+- **Fix Groups** matches your current raid to its imported team and puts listed players into their planned groups with one click. If multiple teams could match, TitanTools asks you to choose. Unlisted players keep their groups.
+
+**Loot Council**
+
+- **Loot Management** is now **Loot Council**. The host can retry missed session invites for raiders who are in a battleground and still in the raid.
+
+#### Guild
+
+**Dungeon Unlocks**
+
+- **Dungeon Keys** is now **Dungeon Unlocks**. It also shows who has **Blood of Innocents**, **Banner of Provocation** and **Brazier of Invocation**, using bag data and the last bank scan.
+- If someone has completed **The Challenge** and their banner is missing, they can appear as **Can re-obtain** once their bags and bank have been checked.
+
+#### Professions
+
+- Tracked cooldowns now alert when they finish while you’re online, as well as at login.
+- The profession refresh reminder closes once you’ve refreshed all the professions it asked you to check.
+
+#### Social & PvP
+
+- **Players & Guilds to Avoid** and **Kill on Sight** now tuck their controls under **Alert Settings**, collapsed by default.
+- Enable **Show reason on alert popups** to see why the person or guild was listed.
+
+#### Officer Hub
+
+- **Character Claims and Links** collapses after your approval takes effect. Reopen it to review any remaining claims.
+
+#### Performance Improvements
+
+- Watch-list checks process nearby nameplates in smaller batches and skip unnecessary player and guild lookups in crowded areas. Mouseover alerts still check immediately.
+- Queued addon messages skip recently disconnected guildmates, reducing stray “No player named…” messages.
 
 ## 0.1.0-dev.54.12
 
