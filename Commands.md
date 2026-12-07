@@ -11,6 +11,7 @@ Type commands in World of Warcraft chat. `/tt` and `/titan` are interchangeable.
 | `/tt kos`, `/tt avoid`, `/tt trust` | Open a blank submission for the selected list. |
 | `/tt kos p`, `/tt avoid p`, `/tt trust p` | Open a player submission for your current target. The form fills in the name when WoW exposes it. |
 | `/tt kos g`, `/tt avoid g`, `/tt trust g` | Open a guild submission for your current target. The form fills in the guild name when WoW exposes it. |
+| `/ttn` or `/tt notes` | Open **Raid Tools → Notes**. |
 | `/ttgr` or `/titangr` | Open the Gold Roll setup for your party or raid. Requires pilot guild access and the **Raid Games** module. |
 
 Add commands open **Session Setup**. The raid leader reviews the queue and clicks **Start Session**. Run add commands outside combat. [Loot Council and Trading](Loot-Council-and-Trading)

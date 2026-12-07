@@ -1,6 +1,46 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.56` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10051932) · [Installation](Installation)
+**Current release** `0.1.0-dev.61.12` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10107682) · [Installation](Installation)
+
+## 0.1.0-dev.61.12
+
+### Major Changes since dev.56
+
+#### Raid Tools
+
+- **Raid Notes** lets you create, search, import and export formatted notes with spell icons and raid markers. Raid leaders can publish a note to the current raid or clear it from raiders’ screens. Clearing preserves saved notes.
+- Open **Raid Notes** with `/ttn`. Use **Show Notes / Hide Notes** to control your own overlay. Under **Settings**, you can adjust its opacity, hide its header or lock it in place. Unlock it to move or resize it.
+- **Loot Council** gives responses, votes and rolls priority during busy sessions. Catch-up transfers start their timeout when sending begins, and failed responses or votes can be retried.
+- **Loot History** filter menus scroll so you can reach every recipient. The Raid Tools sidebar now labels its roster and assignment pages **Rosters** and **Assignments**.
+
+#### Interface
+
+- **Keybindings** are available in **WoW Options → Keybindings → TitanTools**. Press the same shortcut again to close its panel, or use another shortcut to switch panels.
+- **Stealth Mode** in **Settings → Interface** hides TitanTools’ shortcuts on WoW panels and unit menus while keeping the minimap button available. It’s off by default.
+- The sidebar fits its visible labels and supports mouse-wheel scrolling.
+
+#### Guild and Professions
+
+- **Members** remembers your filters across reloads. The **Zone** column shows where online characters are or how long offline characters have been away. **My Characters** hides declined claims.
+- **Dungeon Unlocks** shows online and total counts for each boss summon. The roster lists guildmates who have the required item in their bags or bank, or can re-obtain the Banner of Provocation.
+- **Profession Directory** opens from the TitanTools helmet below the last tab in WoW’s Professions window.
+- **Officer Hub** collapses **Pending Submissions** after the Guild Master publishes a submission.
+
+#### Social & PvP
+
+- **Watch Lists** show full character names in Kill on Sight and Avoid alerts, both on screen and in chat. Each list’s **Alert Settings** explains when its alerts trigger.
+- **Show reason on alert popups** is now on by default for players who haven’t set a preference. You can change it under **List Alert Notifications**.
+
+#### Chat
+
+- TitanTools suppresses stray “No player named…” errors when it can trace them to an addon whisper sent as a guildmate went offline.
+- Update reminders appear once per newer release per UI session, including across loading screens.
+
+#### Performance Improvements
+
+- Members, the Profession Directory, Guild Cooldowns, Loot History and Raid Rosters draw entries near the visible area as you scroll.
+- Profession refreshes combine duplicate scans. Trade Queue items for the same recipient share range checks.
+- Watch lists skip background checks when there are no applicable alerts or whisper labels.
 
 ## 0.1.0-dev.56
 

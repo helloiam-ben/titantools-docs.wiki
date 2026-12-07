@@ -18,6 +18,8 @@ The guild shares the lists. TitanTools keeps your alert preferences on your clie
 
 Avoid starts with chat alerts and whisper labels enabled. Kill on Sight starts with both chat and on-screen alerts enabled. **Alert Sound** selects the sound played with on-screen alerts. Use **Test alert** to preview it.
 
+Popup reasons are on by default for players who haven’t set a preference. Open **Social & PVP → List Alert Settings** and turn off **Show reason on alert popups** to hide the reason on Avoid and Kill on Sight popups.
+
 **Disable warnings in Battlegrounds** is enabled by default for Avoid and KoS. Untick it to allow one warning from that list per match.
 
 Sight alerts use characters WoW exposes through targeting, mouseover and visible nameplates. A guild match needs readable guild information. An Avoid whisper can match the sender’s listed name or guild information TitanTools has observed for that sender.
