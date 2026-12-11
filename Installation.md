@@ -2,7 +2,7 @@
 
 ## Get the current release
 
-**TitanTools 0.1.0-dev.61.12** supports **World of Warcraft: Forever 1.60.1**. Install or update TitanTools in the CurseForge app, or download the ZIP for a manual install. [TitanTools 0.1.0-dev.61.12 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/10107682)
+**TitanTools 0.1.0-dev.62.14** supports **World of Warcraft: Forever 1.60.1**. Install or update TitanTools in the CurseForge app, or download the ZIP for a manual install. [TitanTools 0.1.0-dev.62.14 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/10210496)
 
 ### Install from the ZIP
 
@@ -23,6 +23,7 @@ For a manual update, exit the game and replace the existing `Interface/AddOns/Ti
 
 ## Previous releases and pilot builds
 
+- [TitanTools 0.1.0-dev.61.12 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/10107682)
 - [TitanTools 0.1.0-dev.56 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/10051932)
 - [TitanTools 0.1.0-dev.54.12 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/9939054)
 - [TitanTools 0.1.0-dev.53.6 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/9885108)

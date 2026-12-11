@@ -6,7 +6,7 @@ Check that you installed the Forever ZIP and placed the extracted `TitanTools` f
 
 ## I can open the addon, but a page is missing
 
-Check **Settings → Modules**, enable the page, then `/reload`. The pilot’s guild pages need verified Titan OCE membership in Forever. **Officer Hub** also depends on guild permissions. Raiders outside the guild can reopen their loot responses with `/tt` when they are in an active TitanTools raid. [Settings](Settings) · [Social and Officer Hub](Social-and-Officer-Hub)
+Check **Settings → Modules**, enable the page, then `/reload`. The pilot’s guild pages need verified Titan OCE membership in Forever. **Officer Hub** also depends on guild permissions. Verified guild members can reopen their loot responses through **Raid Tools → Loot Council → Loot Responses**. [Settings](Settings) · [Social and Officer Hub](Social-and-Officer-Hub)
 
 ## A recipe, key or quest report looks stale
 

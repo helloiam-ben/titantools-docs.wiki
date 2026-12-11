@@ -1,6 +1,34 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.61.12` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10107682) · [Installation](Installation)
+**Current release** `0.1.0-dev.62.14` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10210496) · [Installation](Installation)
+
+## 0.1.0-dev.62.14
+
+### Major Changes since dev.61.12
+
+#### Raid Tools
+
+- **Raid Notes** now has a searchable library. Saved notes open in read-only mode. Click **Edit** to make changes, use **Undo** or Ctrl+Z (Cmd+Z on Mac), then **Save** or **Cancel**.
+- **Notes overlay** starts hidden on a fresh install. The **Settings** menu has separate options to show notes automatically in raids or when solo. Notes pushed by the raid leader appear automatically and stay visible until cleared or you leave the raid. Adjust background opacity from the header. Once locked, hover over the bottom-left corner to reveal **Unlock Notes**. A tip in Notes Settings explains how to move or resize the overlay.
+- **Other** adds custom invite keywords, starting with `inv`, for character and Battle.net whispers. A guild-only filter is available. You can also auto-accept party invites from guildmates, convert a full party to a raid on the next keyword invite, and automatically start Advanced Combat Logging when entering a raid instance.
+- **Loot Council** shares completed loot deliveries across Titan OCE raids automatically. Recent awards catch up in the background and appear in the same Loot History export. New sessions use the guild’s standard council settings. Import and export are on the Loot History tab.
+
+#### Professions
+
+- **Profession Directory** groups recipes under the same categories as WoW, shows the required skill to learn each recipe, and displays how many crafts your bag materials cover. Open it with `/ttp`.
+- **Guild crafter tooltips** show who can make an item and their online status. Enable **Show guild crafters on item tooltips** in **Settings → Interface**. When several guildmates can make it, hold **Alt** to see their names.
+
+#### Guild and Interface
+
+- **Guild report quarantine** lets the guild leader clear and block profession, specialisation and scoreboard reports across a character’s approved links. Quarantined characters have a red marker in **Members**. Use `/tt quarantine <character>` to apply it and `/tt unquarantine <character>` to allow fresh reports. TitanTools also rejects out-of-range skill and scoreboard values.
+- **Guild access** now requires verified Titan OCE membership throughout TitanTools.
+- **Members** opens whispers addressed to the selected character. **Officer Hub** keeps review sections open while there’s still work in the queue.
+- **Text fields** keep the caret in place when you tap Backspace repeatedly. Raid Notes also supports drag selection across lines.
+
+#### Performance Improvements
+
+- Builds the guild crafter index in small batches, so showing an item tooltip doesn’t scan the guild’s recipe reports on hover.
+- Gives live loot responses, votes and rolls priority over background loot history.
 
 ## 0.1.0-dev.61.12
 

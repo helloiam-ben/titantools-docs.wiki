@@ -1,16 +1,16 @@
 # Loot Council and Trading
 
-Open TitanTools with `/tt` or `/titan`, then select **Raid Tools → Loot Management**. The raid leader queues items, collects responses, and awards the loot. Council members can vote, and the host uses WoW’s trade window to hand over awarded items.
+Open TitanTools with `/tt` or `/titan`, then select **Raid Tools → Loot Council**. The raid leader queues items, collects responses, and awards the loot. Council members can vote, and the host uses WoW’s trade window to hand over awarded items.
 
-This guide covers TitanTools dev.51.2. Live hosting requires a verified member of the supported pilot guild to lead the raid. Raiders outside the guild can respond as guests with a compatible TitanTools client. [Installation](Installation)
+Live hosting requires a raid leader with verified Titan OCE membership. Raiders need verified Titan OCE membership and a compatible TitanTools client to respond. [Installation](Installation)
 
 ## Respond to loot
 
 1. When the host starts a session, **Loot Responses** shows the items you can respond to and the time remaining.
 2. Hover an item to inspect it. If you want to explain your choice to the council, click **Add note** and enter your note before choosing a response.
-3. Click a response to send it. The host sets the response labels and colours. **Pass** is always available. Each answered item leaves the response window.
+3. Click a response to send it. Choose **BIS**, **Upgrade**, **Offspec**, **PVP** or **Pass**. Each answered item leaves the response window.
 
-While the session is active, guild members can reopen **Raid Tools → Loot Management → Loot Responses**. Guests can use `/tt` or `/titan` to reopen the response window.
+While the session is active, reopen **Raid Tools → Loot Council → Loot Responses**.
 
 ## Why an item may be missing from your loot prompt
 
@@ -23,16 +23,16 @@ TitanTools uses your class and the item information available from WoW Forever t
 
 ## Start a session
 
-1. In **Raid Tools → Loot Management → Session Setup**, use **Scan Bags** to find raid loot with an active trade timer. The equivalent command is `/tt add all`.
+1. In **Raid Tools → Loot Council → Session Setup**, use **Scan Bags** to find raid loot with an active trade timer. The equivalent command is `/tt add all`.
 2. To add ordinary items or unbound bind-on-equip gear, focus the item field and Shift-click each item to add it to the queue. You can also paste links or item IDs and click **Queue Items**. The slash command accepts links and IDs too. [Commands](Commands)
 3. Review the **Session queue**. Use an item’s **×** to remove it or **Clear Items** to empty the setup queue. **Handle Later** closes the separate setup window and keeps its queued items.
 4. With the items ready and no other session active, the raid leader clicks **Start Session**. TitanTools captures the raid roster at the start and sends the session to compatible clients. Players who join later can participate in the next session. **LOOT SESSION IN PROGRESS** appears while a live session is running.
 
 ## Vote and award
 
-In **Loot Council**, choose an item from the item strip. The sortable table shows character, rank, response, average item level, current gear, votes, vote actions, notes, rolls and the time since each raider's last award. Hover gear or note icons for details and a vote count to see who voted. Council members within the host’s **Dashboard access** cutoff can select **Vote** beside an eligible candidate. Your vote updates in the table as it is sent. The item strip and the winner’s row highlight awarded items.
+In **Loot Council**, choose an item from the item strip. The sortable table shows character, rank, response, average item level, current gear, votes, vote actions, notes, rolls and the time since each raider's last award. Hover gear or note icons for details and a vote count to see who voted. Guild ranks 1–4 and the raid leader can select **Vote** beside an eligible candidate. Your vote updates in the table as it is sent. The item strip and the winner’s row highlight awarded items.
 
-Council members can hover over a raider's **Last Item** in Loot Council to see up to five recent awards, including loot assigned earlier in the current session. The age uses whole days since the award. Older imported entries may have only a trade date or no date. The column uses awards this client has recorded or imported from a Loot History export.
+Council members can hover over a raider's **Last Item** in Loot Council to see up to five recent awards, including loot assigned earlier in the current session. The age uses whole days since the award. Older imported entries may have only a trade date or no date. The column includes awards this client recorded, received through guild sync, or imported from a history code.
 
 The host can right-click a raider to **Award** the item using their response, or choose **Award For** to give a configured reason. Use **Re-award** to correct a pending award before delivery. An active trade locks the affected award until the trade has resolved. The host can also change a response or use **Mark as Pass**. To reopen responses for a raider, choose **Reannounce → This item to this player** or **All items to this player**. The selected responses open with a fresh timer.
 
@@ -49,22 +49,17 @@ Use `/tt trade` to reopen the Trade Queue popout. To remove a pending award from
 
 **End Session** sends a raid warning reminding loot recipients to trade the host.
 
-## History and settings
+## Session defaults and Loot History
 
-**Loot History** shows recipients’ full character names in the table and exports. You can filter the table by date, recipient, and reason. It stores verified deliveries on the local client. Click the remove control at the end of a row to delete that local record. The host sends completed deliveries to raid clients that saw the award. Items awarded to the host are recorded when the session ends.
+New sessions give raiders three minutes to respond. The raid leader and guild ranks 1–4 have council access. The fixed award reasons are **Disenchant**, **Guild Bank** and **Free Roll**. Session starts appear in Raid Warning and awards appear in raid chat.
 
-Use **Raid Tools → Loot Management → Settings** to choose the response timer, council rank cutoff, button labels and colours, award reasons, and announcements. Under **Announcements**, choose **Add announcement** to add a session-start raid warning or an award message. Choose the award message’s channel in its row. Click **×** beside a message to remove it. Click **Save Settings**. If you leave with unsaved edits, choose **Save**, **Revert**, or **Stay**. Settings are saved locally. Each live session sends the host's saved responses, labels and colours to that session's participants. When another officer hosts, their saved settings apply. Use a settings code to share one configuration across hosts.
+**Loot History** shows completed deliveries and full character names. TitanTools shares completed deliveries automatically between Titan OCE raids on dev.62.13 or later. Recent deliveries can catch up when you log in or use **Refresh Guild Data**. Use the date, recipient and reason filters to find a delivery. The remove button deletes the entry from your own history.
 
-| To share | Export | Import |
-| --- | --- | --- |
-| Settings | Choose **Export → Settings** and copy the code. | Choose **Import → Settings**, paste the code, and click **Load Settings**. Review the draft, then click **Save Settings** to apply it. |
-| History | Choose **Export → History** and copy the code. | Choose **Import → History**, paste the code, and click **Merge History**. TitanTools reports how many records were added or skipped. |
-
-History codes add records to the local history view and skip duplicate awards. Complete pending deliveries through the native trade window. [Troubleshooting](Troubleshooting)
+Choose **Export History** in the **Loot History** tab to copy an export that includes local deliveries and deliveries received from other raids. Choose **Import History**, paste a history code, then click **Merge History** to add any missing deliveries. [Troubleshooting](Troubleshooting)
 
 ## Practise with a simulation
 
-Choose **Raid Tools → Loot Management → Settings → Simulate Session** to practise responses, voting, and awards with sample items. To practise a delivery, choose **Open Trade**, **Accept Trade**, then **Simulate Completed Trade**. Starting a simulation saves the current Loot Management settings. Sample awards and trades stay in the simulation. **End Simulation** in **Loot Council** returns to the live views.
+Type `/tt lc test` outside combat and when no live loot session is active. Use the sample items to practise responses, voting and awards. To practise a delivery, choose **Open Trade**, **Accept Trade**, then **Simulate Completed Trade**. Sample awards and trades stay in the simulation. Click **End Simulation** to return to the live views.
 
 ## Common questions
 
@@ -76,4 +71,4 @@ Choose **Raid Tools → Loot Management → Settings → Simulate Session** to p
 
 **Why didn’t TitanTools place an awarded item?** Check the recipient, empty trade slots, your cursor, and the item’s current trade eligibility. Verify the item in your bags and place it through WoW’s trade window if eligible. Check each copy when there are several with the same name.
 
-**Why is an award missing from history?** An award waits in **Trade Queue** until verified delivery. If you missed a completed delivery, someone who recorded it can share a **History** code. [Troubleshooting](Troubleshooting)
+**Why is an award missing from history?** An award waits in **Trade Queue** until verified delivery. If a completed delivery is missing, give guild sync time to catch up or use **Import History** with a code from someone who recorded it. [Troubleshooting](Troubleshooting)
