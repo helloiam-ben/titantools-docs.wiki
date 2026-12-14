@@ -1,6 +1,34 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.62.14` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10210496) · [Installation](Installation)
+**Current release** `0.1.0-dev.62.21` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10297877) · [Installation](Installation)
+
+## 0.1.0-dev.62.21
+
+### Major Changes since dev.62.14
+
+**Interface**
+
+- Choose **Compact** or **Relaxed** under **Settings → Interface → Layout density**. Compact is the default and fits more on screen at the same text size. Narrow windows put navigation in a top-left menu and keep pages grouped under their section names.
+
+**Raid Tools**
+
+- **Ready Check** opens a standalone popup when a raid leader or assistant starts a WoW ready check. Raiders see their own checks, while leaders and assistants see the raid’s responses, class buffs, consumables and repair status. Buff checks adapt to the classes in the raid. A `?` means TitanTools was not found.
+- **Rosters** pins your current team at the top in green. Raid leaders and assistants can drag a stand-in onto an absent player or open slot, then use **Fix Groups** for their current raid without moving someone manually first. Officers can also drag players between slots in the shared roster. Raid sizes with no populated teams show **No rosters**.
+- **Raid Notes** saves notes pushed by the raid leader to each raider’s library. Pushing a note with the same title updates it. A different title adds a separate note.
+- **Other** fixes keyword invites after a party converts to a raid. Raid leaders and assistants can keep inviting by whisper.
+
+**Loot Council**
+
+- Retries missing **Current Gear** reports and keeps the response popup open through brief roster interruptions. Loot response items use WoW’s normal equipped-item comparison, and authorised users can open **Addon Versions** during a session.
+- Confirmed handoffs clear the **Trade Queue** and enter **Loot History**, including when the recipient starts the trade or the host adds the item manually. Matching Loot Council handoffs suppress the appearance-removal warning.
+
+**Guild**
+
+- Right-clicking a name in **Members** opens a whisper composer addressed to that player and preserves any draft in WoW chat.
+
+**Performance Improvements**
+
+- Gives live loot responses, awards and delivery confirmations priority over bulk gear reports. Reduces duplicate award traffic within the raid.
 
 ## 0.1.0-dev.62.14
 

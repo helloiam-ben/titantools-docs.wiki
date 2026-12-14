@@ -2,7 +2,7 @@
 
 TitanTools brings raid loot, raid games, guild crafting, character links, dungeon keys, and quest progress together in one addon for **World of Warcraft: Forever**.
 
-**Current release** `0.1.0-dev.62.14`. [Release Notes](Release-Notes)
+**Current release** `0.1.0-dev.62.21`. [Release Notes](Release-Notes)
 
 TitanTools requires verified Titan OCE membership.
 
