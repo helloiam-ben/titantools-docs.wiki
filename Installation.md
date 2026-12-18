@@ -2,7 +2,7 @@
 
 ## Get the current release
 
-**TitanTools 0.1.0-dev.62.21** supports **World of Warcraft: Forever 1.60.1**. Install or update TitanTools in the CurseForge app, or download the ZIP for a manual install. [TitanTools 0.1.0-dev.62.21 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/10297877)
+**TitanTools 0.1.0-dev.62.45** supports **World of Warcraft: Forever 1.60.1**. Install or update TitanTools in the CurseForge app, or download the ZIP for a manual install. [TitanTools 0.1.0-dev.62.45 on CurseForge](https://www.curseforge.com/wow/addons/titantools/files/10424158)
 
 ### Install from the ZIP
 

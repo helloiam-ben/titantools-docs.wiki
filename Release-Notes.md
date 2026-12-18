@@ -1,6 +1,50 @@
 # Release Notes
 
-**Current release** `0.1.0-dev.62.21` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10297877) · [Installation](Installation)
+**Current release** `0.1.0-dev.62.45` for WoW Forever 1.60.1. [CurseForge download](https://www.curseforge.com/wow/addons/titantools/files/10424158) · [Installation](Installation)
+
+## 0.1.0-dev.62.45
+
+### Major Changes since dev.62.21
+
+**Interface**
+
+- TitanTools has a more compact, tabbed layout with consistent controls across pages. The main window remembers its size and position, minimises to a small badge, and uses a top-left menu when the window is narrow.
+- Set a class theme or enable **Reduce motion** under **Settings → Interface → Appearance**. **Menu Icons** defaults to **WoW Icons**, with **Custom Icons** also available.
+- **Settings → Modules** lets you choose which guild features to use. Turning off Professions hides other crafters and refresh reminders for you. Your recipes still sync to guildmates.
+- **About** now has **Add-on Version** and **Performance** tabs. Performance shows estimated storage, CPU and memory readings, and a 60-second sample of normal TitanTools network traffic.
+
+**Guild**
+
+- **Members** has a simpler **Online Only** filter, click-to-sort headers, and public guild notes. Hover a class icon to see the character’s specs. An offline main appears blue when a linked alt is online.
+- **My Characters** is a tab under **Members**. Use the row menu or right-click to manage your main and linked alts.
+- **Watchlists** brings Players to Avoid, Trusted Players, Kill on Sight and alert settings together. **Officer Hub** now has an approvals badge and a searchable **Claimed Characters** tab.
+- **Scoreboard** adds **Fish Caught**, **Flight Paths Taken** and **Duels Won**.
+
+**Professions**
+
+- Shift-click a recipe in **Guild Directory** with WoW chat open to insert its link. With the Auction House open and Auctionator enabled, click **Auctionator** to open **Shopping** with a list for the recipe’s materials.
+- Directory filters, crafter tooltips and refresh reminders are in **Professions → Settings**.
+
+**Raiding**
+
+- Officers can import one roster at a time from Raid Tracker or Discord under **Raid Group → Groups**. Rosters are saved by team, size and date. Drag stand-ins into empty slots or onto absent players, then use **Save Groups** or **Revert Groups**. Leaders and assistants can use **Fix Groups** to apply the layout to the current raid.
+- **Raid Group → Roles** lets raid leaders save character names for automatic main-tank and raid-assistant assignments. Invite and combat logging options are together in **Raid Group → Settings**. Keyword invites work through the transition from party to raid and in an existing raid.
+- **Raid Audit on Ready Check** is under **Raid Group → Settings**. Raid leaders and assistants see ready responses, class buffs that match the raid’s makeup, food, flasks, elixirs and repair percentages. The optional popup is on by default and closes on combat or 15 seconds after the check ends.
+- **Shared Notes** has dedicated **Notes** and **Settings** tabs. Overlay visibility and **Show Notes** are in Settings.
+
+**Loot Council**
+
+- Tier tokens compare against equipped gear in the reward slot. Druids can respond to polearms, and disenchant awards stay out of recent gear.
+- Live responses, awards and trade confirmations take priority during busy sessions. Gear reports that have already started get a chance to finish before they expire.
+
+**Retired features**
+
+- Removed Games, the standalone Quests and Tier 0.5 pages, Dungeon Unlocks, the guild profession cooldown directory, Raid Assignments, and right-click whisper from Members. Character profiles still show raid attunements, and Loot Council still supports loot rolls.
+
+**Performance Improvements**
+
+- Reuses guild roster data during profession sync and last-online readings during Members redraws. Storage estimates run in short background slices so you can keep using the window while they calculate.
+- **Refresh measurements** updates CPU and memory readings and addon rankings in place, with five seconds between manual samples.
 
 ## 0.1.0-dev.62.21
 
